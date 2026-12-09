@@ -1,0 +1,35 @@
+diff --git a/core_train.py b/core_train.py
+index c9a8b04..5b9b899 100644
+--- a/core_train.py
++++ b/core_train.py
+@@ -681,17 +681,25 @@ class Trainer:
+                 )
+                 validation_logs.update(acc_logs)
+                 if self.config.data.test_generalization:
+-                    acc_logs = (
+-                        self.generalization_dataloader.dataset.evaluate_stargraph(
++                    def iter_dataloaders(dataloaders):
++                        if isinstance(dataloaders, (list, tuple)):
++                            for dataloader in dataloaders:
++                                yield from iter_dataloaders(dataloader)
++                        else:
++                            yield dataloaders
++
++                    for generalization_dataloader in iter_dataloaders(
++                        self.generalization_dataloader
++                    ):
++                        acc_logs = generalization_dataloader.dataset.evaluate_stargraph(
+                             self.model,
+-                            self.generalization_dataloader,
++                            generalization_dataloader,
+                             self.config,
+                             self.fabric,
+                             show_progress_bar=self.show_progress_bar,
+                             generalization=True,
+                         )
+-                    )
+-                    validation_logs.update(acc_logs)
++                        validation_logs.update(acc_logs)
+             # countdown
+             elif self.config.data.dataset == "countdown":
+                 acc_logs = self.val_dataloader.dataset.evaluate_countdown(
