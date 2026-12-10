@@ -1,0 +1,36 @@
+{
+  "job": "29555",
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "torch": "2.6.0+cu124",
+  "seconds_including_startup_and_evaluation": {
+    "gpt": 19.22501965899999,
+    "nextlat": 14.267637495000002
+  },
+  "config": {
+    "seed": 1234,
+    "num_paths": 5,
+    "path_length": 5,
+    "max_nodes": 100,
+    "train_examples": 1024,
+    "validation_examples": 64,
+    "test_examples": 64,
+    "layers": 12,
+    "heads": 6,
+    "width": 384,
+    "batch_size": 512,
+    "steps": 10,
+    "eval_every": 10,
+    "learning_rate": 0.0005,
+    "weight_decay": 0.1,
+    "grad_clip": 100,
+    "horizon": 3,
+    "lambda_mse": 1.0,
+    "lambda_kl": 1.0,
+    "proj_factor": 0.5,
+    "threads": 4,
+    "precision": "bf16-mixed",
+    "micro_batch_size": 64,
+    "eval_batch_size": 64,
+    "scope": "10-step GPU smoke check, not a research result"
+  }
+}

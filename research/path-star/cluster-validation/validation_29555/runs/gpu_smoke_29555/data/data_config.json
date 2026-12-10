@@ -1,0 +1,8 @@
+{
+  "num_paths": 5,
+  "path_length": 5,
+  "max_nodes": 100,
+  "train_examples": 1024,
+  "validation_examples": 64,
+  "test_examples": 64
+}

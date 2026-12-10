@@ -1,0 +1,14 @@
+{
+  "seeds": [1234, 1235, 1236],
+  "conditions": ["gpt", "full", "weight-005", "weight-010", "weight-025", "half-weight", "double-weight", "smooth-l1", "kl", "mtp"],
+  "route_inputs_sha256": "d105fe7de4876dd8400058927ad5de084043c6eec9dbaecee12ce8b481d004c5",
+  "training_steps": 5645,
+  "calibration_examples": 1000,
+  "calibration_candidate_limit": 100000,
+  "temperature_bounds": [0.05, 20.0],
+  "ece_bins": 15,
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 721,
+  "trajectory_rank_blocks": 256,
+  "trajectory_loss_blocks": 32
+}

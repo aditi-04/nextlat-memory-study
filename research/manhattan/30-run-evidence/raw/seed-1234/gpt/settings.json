@@ -1,0 +1,36 @@
+{
+  "algorithm": "gpt",
+  "seed": 1234,
+  "device": "cuda",
+  "layers": 8,
+  "width": 384,
+  "heads": 8,
+  "horizon": 8,
+  "batch": 32,
+  "microbatch": 4,
+  "max_steps": null,
+  "suffix_samples": 30,
+  "steps": 5645,
+  "evaluation_sha256": "91467e6527092af4345b1351d47ef8f7c12a39dff7bb8dd36e66c8b78ed9317f",
+  "data": {
+    "revision": "0de5c8e097ad84d25b181ed6465d007a3583d78c",
+    "train_routes": 1000000,
+    "pairs_per_type": 100,
+    "eval_shard": 362,
+    "block_size": 256,
+    "train_shards": [
+      180,
+      37,
+      74,
+      111,
+      148,
+      222,
+      259,
+      296
+    ],
+    "blocks": 180669,
+    "vocab_size": 4587,
+    "eos": 1
+  },
+  "upstream_commit": "3770be6009cea2b3c455a9ce7f2ca88b504bb955"
+}

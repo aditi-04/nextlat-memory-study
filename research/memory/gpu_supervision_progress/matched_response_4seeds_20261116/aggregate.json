@@ -1,0 +1,954 @@
+[
+  {
+    "condition": "response_ntp",
+    "delay": 4,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.96435546875,
+      "sd": 0.0556640625
+    },
+    "non_answer_rate": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 0.923095703125,
+      "sd": 0.051202833599914
+    },
+    "at_query_answer_probe": {
+      "mean": 0.987548828125,
+      "sd": 0.02059867951935465
+    }
+  },
+  {
+    "condition": "response_ntp",
+    "delay": 5,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.970947265625,
+      "sd": 0.05553184109102912
+    },
+    "non_answer_rate": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 0.9287109375,
+      "sd": 0.040172324123812234
+    },
+    "at_query_answer_probe": {
+      "mean": 0.998046875,
+      "sd": 0.00390625
+    }
+  },
+  {
+    "condition": "response_ntp",
+    "delay": 6,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.970703125,
+      "sd": 0.05859375
+    },
+    "non_answer_rate": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 0.913818359375,
+      "sd": 0.044549253516431186
+    },
+    "at_query_answer_probe": {
+      "mean": 0.9951171875,
+      "sd": 0.009765625
+    }
+  },
+  {
+    "condition": "response_ntp",
+    "delay": 7,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.9658203125,
+      "sd": 0.068359375
+    },
+    "non_answer_rate": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 0.91717529296875,
+      "sd": 0.04521739889330758
+    },
+    "at_query_answer_probe": {
+      "mean": 0.99609375,
+      "sd": 0.0078125
+    }
+  },
+  {
+    "condition": "response_ntp",
+    "delay": 8,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.970703125,
+      "sd": 0.05859375
+    },
+    "non_answer_rate": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 0.91717529296875,
+      "sd": 0.05233362773743611
+    },
+    "at_query_answer_probe": {
+      "mean": 0.9970703125,
+      "sd": 0.005859375
+    }
+  },
+  {
+    "condition": "response_ntp",
+    "delay": 9,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.9775390625,
+      "sd": 0.044921875
+    },
+    "non_answer_rate": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 0.92718505859375,
+      "sd": 0.04224567640630151
+    },
+    "at_query_answer_probe": {
+      "mean": 0.9990234375,
+      "sd": 0.001953125
+    }
+  },
+  {
+    "condition": "response_ntp",
+    "delay": 10,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.97265625,
+      "sd": 0.0546875
+    },
+    "non_answer_rate": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 0.92315673828125,
+      "sd": 0.046388592598527886
+    },
+    "at_query_answer_probe": {
+      "mean": 0.9951171875,
+      "sd": 0.009765625
+    }
+  },
+  {
+    "condition": "response_ntp",
+    "delay": 11,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.9736328125,
+      "sd": 0.052734375
+    },
+    "non_answer_rate": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 0.89453125,
+      "sd": 0.0654372784969998
+    },
+    "at_query_answer_probe": {
+      "mean": 0.99755859375,
+      "sd": 0.0048828125
+    }
+  },
+  {
+    "condition": "response_ntp",
+    "delay": 12,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.978515625,
+      "sd": 0.04296875
+    },
+    "non_answer_rate": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 0.8768310546875,
+      "sd": 0.07494507473843251
+    },
+    "at_query_answer_probe": {
+      "mean": 0.98779296875,
+      "sd": 0.0244140625
+    }
+  },
+  {
+    "condition": "response_ntp",
+    "delay": 13,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.9716796875,
+      "sd": 0.056640625
+    },
+    "non_answer_rate": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 0.87811279296875,
+      "sd": 0.07345546610864644
+    },
+    "at_query_answer_probe": {
+      "mean": 0.9912109375,
+      "sd": 0.017578125
+    }
+  },
+  {
+    "condition": "response_ntp",
+    "delay": 14,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.9755859375,
+      "sd": 0.048828125
+    },
+    "non_answer_rate": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 0.89715576171875,
+      "sd": 0.06385055309813856
+    },
+    "at_query_answer_probe": {
+      "mean": 0.991943359375,
+      "sd": 0.01611328125
+    }
+  },
+  {
+    "condition": "response_ntp",
+    "delay": 15,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.9775390625,
+      "sd": 0.044921875
+    },
+    "non_answer_rate": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 0.9141845703125,
+      "sd": 0.04888038381857679
+    },
+    "at_query_answer_probe": {
+      "mean": 0.9951171875,
+      "sd": 0.009765625
+    }
+  },
+  {
+    "condition": "response_ntp",
+    "delay": 16,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.9833984375,
+      "sd": 0.033203125
+    },
+    "non_answer_rate": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 0.92352294921875,
+      "sd": 0.05172454916719311
+    },
+    "at_query_answer_probe": {
+      "mean": 0.99609375,
+      "sd": 0.0078125
+    }
+  },
+  {
+    "condition": "response_ntp",
+    "delay": 24,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.787109375,
+      "sd": 0.16787788239800233
+    },
+    "non_answer_rate": {
+      "mean": 0.001220703125,
+      "sd": 0.00244140625
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 0.78167724609375,
+      "sd": 0.07678455537257302
+    },
+    "at_query_answer_probe": {
+      "mean": 0.789306640625,
+      "sd": 0.1618235569419345
+    }
+  },
+  {
+    "condition": "response_ntp",
+    "delay": 32,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.74072265625,
+      "sd": 0.1759647118420035
+    },
+    "non_answer_rate": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 0.6802978515625,
+      "sd": 0.028485746712298816
+    },
+    "at_query_answer_probe": {
+      "mean": 0.74365234375,
+      "sd": 0.18302580732412338
+    }
+  },
+  {
+    "condition": "response_ntp",
+    "delay": 48,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.88037109375,
+      "sd": 0.06942299405584856
+    },
+    "non_answer_rate": {
+      "mean": 0.007568359375,
+      "sd": 0.01513671875
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 0.6781005859375,
+      "sd": 0.029936525694005445
+    },
+    "at_query_answer_probe": {
+      "mean": 0.87548828125,
+      "sd": 0.07649046954459322
+    }
+  },
+  {
+    "condition": "response_ntp",
+    "delay": 64,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.691650390625,
+      "sd": 0.13672892214762764
+    },
+    "non_answer_rate": {
+      "mean": 0.010986328125,
+      "sd": 0.02197265625
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 0.626220703125,
+      "sd": 0.024861620347853452
+    },
+    "at_query_answer_probe": {
+      "mean": 0.6884765625,
+      "sd": 0.14430012135966505
+    }
+  },
+  {
+    "condition": "response_nextlat1",
+    "delay": 4,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.986328125,
+      "sd": 0.02734375
+    },
+    "non_answer_rate": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 1.0,
+      "sd": 0.0
+    },
+    "at_query_answer_probe": {
+      "mean": 1.0,
+      "sd": 0.0
+    }
+  },
+  {
+    "condition": "response_nextlat1",
+    "delay": 5,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.9765625,
+      "sd": 0.046875
+    },
+    "non_answer_rate": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 1.0,
+      "sd": 0.0
+    },
+    "at_query_answer_probe": {
+      "mean": 1.0,
+      "sd": 0.0
+    }
+  },
+  {
+    "condition": "response_nextlat1",
+    "delay": 6,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.9921875,
+      "sd": 0.015625
+    },
+    "non_answer_rate": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 1.0,
+      "sd": 0.0
+    },
+    "at_query_answer_probe": {
+      "mean": 1.0,
+      "sd": 0.0
+    }
+  },
+  {
+    "condition": "response_nextlat1",
+    "delay": 7,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.990234375,
+      "sd": 0.01953125
+    },
+    "non_answer_rate": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 1.0,
+      "sd": 0.0
+    },
+    "at_query_answer_probe": {
+      "mean": 1.0,
+      "sd": 0.0
+    }
+  },
+  {
+    "condition": "response_nextlat1",
+    "delay": 8,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.986328125,
+      "sd": 0.02734375
+    },
+    "non_answer_rate": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 1.0,
+      "sd": 0.0
+    },
+    "at_query_answer_probe": {
+      "mean": 1.0,
+      "sd": 0.0
+    }
+  },
+  {
+    "condition": "response_nextlat1",
+    "delay": 9,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.9853515625,
+      "sd": 0.029296875
+    },
+    "non_answer_rate": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 1.0,
+      "sd": 0.0
+    },
+    "at_query_answer_probe": {
+      "mean": 1.0,
+      "sd": 0.0
+    }
+  },
+  {
+    "condition": "response_nextlat1",
+    "delay": 10,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.9931640625,
+      "sd": 0.013671875
+    },
+    "non_answer_rate": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 1.0,
+      "sd": 0.0
+    },
+    "at_query_answer_probe": {
+      "mean": 1.0,
+      "sd": 0.0
+    }
+  },
+  {
+    "condition": "response_nextlat1",
+    "delay": 11,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.982421875,
+      "sd": 0.03515625
+    },
+    "non_answer_rate": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 1.0,
+      "sd": 0.0
+    },
+    "at_query_answer_probe": {
+      "mean": 1.0,
+      "sd": 0.0
+    }
+  },
+  {
+    "condition": "response_nextlat1",
+    "delay": 12,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.990234375,
+      "sd": 0.01953125
+    },
+    "non_answer_rate": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 1.0,
+      "sd": 0.0
+    },
+    "at_query_answer_probe": {
+      "mean": 1.0,
+      "sd": 0.0
+    }
+  },
+  {
+    "condition": "response_nextlat1",
+    "delay": 13,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.99609375,
+      "sd": 0.0078125
+    },
+    "non_answer_rate": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 1.0,
+      "sd": 0.0
+    },
+    "at_query_answer_probe": {
+      "mean": 1.0,
+      "sd": 0.0
+    }
+  },
+  {
+    "condition": "response_nextlat1",
+    "delay": 14,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.9931640625,
+      "sd": 0.013671875
+    },
+    "non_answer_rate": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 1.0,
+      "sd": 0.0
+    },
+    "at_query_answer_probe": {
+      "mean": 1.0,
+      "sd": 0.0
+    }
+  },
+  {
+    "condition": "response_nextlat1",
+    "delay": 15,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.98828125,
+      "sd": 0.0234375
+    },
+    "non_answer_rate": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 1.0,
+      "sd": 0.0
+    },
+    "at_query_answer_probe": {
+      "mean": 1.0,
+      "sd": 0.0
+    }
+  },
+  {
+    "condition": "response_nextlat1",
+    "delay": 16,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.988037109375,
+      "sd": 0.02392578125
+    },
+    "non_answer_rate": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 1.0,
+      "sd": 0.0
+    },
+    "at_query_answer_probe": {
+      "mean": 1.0,
+      "sd": 0.0
+    }
+  },
+  {
+    "condition": "response_nextlat1",
+    "delay": 24,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.75927734375,
+      "sd": 0.13428474174696162
+    },
+    "non_answer_rate": {
+      "mean": 0.018310546875,
+      "sd": 0.03662109375
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 0.8321533203125,
+      "sd": 0.08345313203182261
+    },
+    "at_query_answer_probe": {
+      "mean": 0.771484375,
+      "sd": 0.1277568707892228
+    }
+  },
+  {
+    "condition": "response_nextlat1",
+    "delay": 32,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.707763671875,
+      "sd": 0.12474383490955006
+    },
+    "non_answer_rate": {
+      "mean": 0.0498046875,
+      "sd": 0.099609375
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 0.79095458984375,
+      "sd": 0.08479389123708744
+    },
+    "at_query_answer_probe": {
+      "mean": 0.73974609375,
+      "sd": 0.10105259367596323
+    }
+  },
+  {
+    "condition": "response_nextlat1",
+    "delay": 48,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.660888671875,
+      "sd": 0.12189799034875874
+    },
+    "non_answer_rate": {
+      "mean": 0.0556640625,
+      "sd": 0.111328125
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 0.71917724609375,
+      "sd": 0.1473631376615903
+    },
+    "at_query_answer_probe": {
+      "mean": 0.6865234375,
+      "sd": 0.11458980657614731
+    }
+  },
+  {
+    "condition": "response_nextlat1",
+    "delay": 64,
+    "n": 4,
+    "seeds": [
+      1240,
+      1241,
+      1242,
+      1243
+    ],
+    "passed_learning_gate": 3,
+    "native_answer_accuracy": {
+      "mean": 0.646484375,
+      "sd": 0.02397389666604423
+    },
+    "non_answer_rate": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "prequery_logistic_bit_probe": {
+      "mean": 0.67388916015625,
+      "sd": 0.12234935148431272
+    },
+    "at_query_answer_probe": {
+      "mean": 0.6435546875,
+      "sd": 0.019036707704705006
+    }
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "gpt": {
+    "job_id": 29574,
+    "steps": 20000,
+    "test_examples": 20000,
+    "sampled_correct_paths": 3725,
+    "greedy_correct_paths": 3793,
+    "all_training_fields_finite": true,
+    "artifacts_match_sha256": true,
+    "stdout_matches_results_json": true,
+    "job_success_marker": true,
+    "checkpoint_re_evaluation_performed": false
+  },
+  "nextlat": {
+    "job_id": 29575,
+    "steps": 20000,
+    "test_examples": 20000,
+    "sampled_correct_paths": 19726,
+    "greedy_correct_paths": 19900,
+    "all_training_fields_finite": true,
+    "artifacts_match_sha256": true,
+    "stdout_matches_results_json": true,
+    "job_success_marker": true,
+    "checkpoint_re_evaluation_performed": false
+  },
+  "source_pdf_sha256": "7053798fe919915d0be1f03165f69f96b4e4076114077197c34d99efb767c33f",
+  "upstream_hashes_verified": 8,
+  "paper_locations": {
+    "result": "p. 9, Figure 6, middle G(5,5) group",
+    "hyperparameters": "p. 29, Table 5, Path-Star column",
+    "evaluation": "p. 30, Appendix F.3"
+  }
+}

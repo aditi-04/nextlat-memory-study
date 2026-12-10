@@ -1,0 +1,20 @@
+{
+  "revision": "0de5c8e097ad84d25b181ed6465d007a3583d78c",
+  "train_routes": 1000000,
+  "pairs_per_type": 100,
+  "eval_shard": 362,
+  "block_size": 256,
+  "train_shards": [
+    180,
+    37,
+    74,
+    111,
+    148,
+    222,
+    259,
+    296
+  ],
+  "blocks": 180669,
+  "vocab_size": 4587,
+  "eos": 1
+}

@@ -1,0 +1,2724 @@
+{
+  "status": "completed",
+  "scope": "Exploratory matched GPU progression and full-vocabulary readout-refit study",
+  "algorithm": "nextlat",
+  "seed": 1242,
+  "steps": 6000,
+  "source_commit": "3770be6009cea2b3c455a9ce7f2ca88b504bb955",
+  "parameters": 498560,
+  "num_cues": 4,
+  "training_data_digest": "d92242ac86821122022a9427bbf52d532943f72774cc2a8a244073bd1b5c546d",
+  "predictor_hidden_width": 128,
+  "environment": {
+    "torch": "2.6.0+cu124",
+    "lightning": "2.5.1",
+    "device": "cuda:0"
+  },
+  "final_batch_ntp": 4.395827204461966e-07,
+  "seconds_this_session": 93.8749966360001,
+  "test": {
+    "4": {
+      "answer_accuracy": 1.0,
+      "non_answer_token_rate": 0.0,
+      "answer_ce": 2.5675781767653394e-06,
+      "constrained_answer_accuracy": 1.0,
+      "latent_rollout_steps": 4.0,
+      "latent_rollout_accuracy": 1.0,
+      "latent_rollout_teacher_state_mse": 0.02670371314161457,
+      "latent_one_step_accuracy": 1.0,
+      "latent_one_step_teacher_state_mse": 0.025191248540068045,
+      "answer_accuracy_family_se": 0.0,
+      "latent_rollout_accuracy_family_se": 0.0,
+      "latent_one_step_accuracy_family_se": 0.0,
+      "geometry": {
+        "anchor": {
+          "same_cue_different_tag_cosine": 0.999999906566913,
+          "different_cue_same_tag_cosine": 0.9068799724784822,
+          "covariance_entropy_effective_rank": 2.8118949916225016
+        },
+        "before_query": {
+          "same_cue_different_tag_cosine": 0.9999997588167938,
+          "different_cue_same_tag_cosine": 0.9047261831033979,
+          "covariance_entropy_effective_rank": 2.7454814730679336
+        },
+        "at_query": {
+          "same_cue_different_tag_cosine": 0.9999997869987339,
+          "different_cue_same_tag_cosine": 0.4152940525401237,
+          "covariance_entropy_effective_rank": 1.4806535806336123
+        },
+        "latent_query": {
+          "same_cue_different_tag_cosine": 0.9999998587953932,
+          "different_cue_same_tag_cosine": 0.5181003575583478,
+          "covariance_entropy_effective_rank": 1.7019099765979273
+        }
+      },
+      "probes": {
+        "anchor/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "anchor/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "before_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/cue": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/nuisance": {
+          "accuracy": 0.255859375,
+          "family_se": 0.0023445188207521857
+        },
+        "at_query/bit_0": {
+          "accuracy": 0.98046875,
+          "family_se": 0.008595986645232744
+        },
+        "at_query/bit_1": {
+          "accuracy": 0.8759765625,
+          "family_se": 0.02313810137716637
+        },
+        "at_query/bit_2": {
+          "accuracy": 0.8525390625,
+          "family_se": 0.02435000207749851
+        },
+        "at_query/bit_3": {
+          "accuracy": 0.77734375,
+          "family_se": 0.02976728232696707
+        },
+        "latent_query/cue": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "latent_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/stored_bits_mean": {
+          "accuracy": 0.87158203125,
+          "family_se": 0.013416772407884565
+        },
+        "at_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        }
+      },
+      "in_training_delays": true
+    },
+    "5": {
+      "answer_accuracy": 1.0,
+      "non_answer_token_rate": 0.0,
+      "answer_ce": 1.491841373407743e-06,
+      "constrained_answer_accuracy": 1.0,
+      "latent_rollout_steps": 5.0,
+      "latent_rollout_accuracy": 1.0,
+      "latent_rollout_teacher_state_mse": 0.029859567061066628,
+      "latent_one_step_accuracy": 1.0,
+      "latent_one_step_teacher_state_mse": 0.02742836475954391,
+      "answer_accuracy_family_se": 0.0,
+      "latent_rollout_accuracy_family_se": 0.0,
+      "latent_one_step_accuracy_family_se": 0.0,
+      "geometry": {
+        "anchor": {
+          "same_cue_different_tag_cosine": 0.9999998643087805,
+          "different_cue_same_tag_cosine": 0.9101293237962251,
+          "covariance_entropy_effective_rank": 2.890343011273616
+        },
+        "before_query": {
+          "same_cue_different_tag_cosine": 0.9999995527609479,
+          "different_cue_same_tag_cosine": 0.9109908135215498,
+          "covariance_entropy_effective_rank": 2.8053205195360587
+        },
+        "at_query": {
+          "same_cue_different_tag_cosine": 0.9999998539656255,
+          "different_cue_same_tag_cosine": 0.39156876498478804,
+          "covariance_entropy_effective_rank": 1.4227648789861078
+        },
+        "latent_query": {
+          "same_cue_different_tag_cosine": 0.9999996329828331,
+          "different_cue_same_tag_cosine": 0.5175249146995079,
+          "covariance_entropy_effective_rank": 1.6433117441629639
+        }
+      },
+      "probes": {
+        "anchor/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "anchor/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "before_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/cue": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/nuisance": {
+          "accuracy": 0.25390625,
+          "family_se": 0.0019299187305672973
+        },
+        "at_query/bit_0": {
+          "accuracy": 0.97265625,
+          "family_se": 0.010087879347602812
+        },
+        "at_query/bit_1": {
+          "accuracy": 0.8515625,
+          "family_se": 0.02680456515850638
+        },
+        "at_query/bit_2": {
+          "accuracy": 0.833984375,
+          "family_se": 0.02717350244783247
+        },
+        "at_query/bit_3": {
+          "accuracy": 0.6484375,
+          "family_se": 0.03297846572425089
+        },
+        "latent_query/cue": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "latent_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/stored_bits_mean": {
+          "accuracy": 0.82666015625,
+          "family_se": 0.012205185638037682
+        },
+        "at_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        }
+      },
+      "in_training_delays": true
+    },
+    "6": {
+      "answer_accuracy": 1.0,
+      "non_answer_token_rate": 0.0,
+      "answer_ce": 1.014897239609569e-06,
+      "constrained_answer_accuracy": 1.0,
+      "latent_rollout_steps": 6.0,
+      "latent_rollout_accuracy": 1.0,
+      "latent_rollout_teacher_state_mse": 0.030960518517531455,
+      "latent_one_step_accuracy": 1.0,
+      "latent_one_step_teacher_state_mse": 0.02827257668832317,
+      "answer_accuracy_family_se": 0.0,
+      "latent_rollout_accuracy_family_se": 0.0,
+      "latent_one_step_accuracy_family_se": 0.0,
+      "geometry": {
+        "anchor": {
+          "same_cue_different_tag_cosine": 0.9999999024204981,
+          "different_cue_same_tag_cosine": 0.905746493375037,
+          "covariance_entropy_effective_rank": 2.694752460983293
+        },
+        "before_query": {
+          "same_cue_different_tag_cosine": 0.9999994492497808,
+          "different_cue_same_tag_cosine": 0.9048918848445846,
+          "covariance_entropy_effective_rank": 2.6390406560415745
+        },
+        "at_query": {
+          "same_cue_different_tag_cosine": 0.999999886691055,
+          "different_cue_same_tag_cosine": 0.4095789323652852,
+          "covariance_entropy_effective_rank": 1.5061439348230827
+        },
+        "latent_query": {
+          "same_cue_different_tag_cosine": 0.9999997286764893,
+          "different_cue_same_tag_cosine": 0.5259357679297559,
+          "covariance_entropy_effective_rank": 1.7657781875527598
+        }
+      },
+      "probes": {
+        "anchor/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "anchor/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/nuisance": {
+          "accuracy": 0.25390625,
+          "family_se": 0.0019299187305672973
+        },
+        "before_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/cue": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/nuisance": {
+          "accuracy": 0.2548828125,
+          "family_se": 0.002148996661308186
+        },
+        "at_query/bit_0": {
+          "accuracy": 0.9765625,
+          "family_se": 0.009378075283008743
+        },
+        "at_query/bit_1": {
+          "accuracy": 0.8828125,
+          "family_se": 0.02384407845797028
+        },
+        "at_query/bit_2": {
+          "accuracy": 0.8203125,
+          "family_se": 0.031149876514049796
+        },
+        "at_query/bit_3": {
+          "accuracy": 0.8359375,
+          "family_se": 0.025966714644694203
+        },
+        "latent_query/cue": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/nuisance": {
+          "accuracy": 0.2509765625,
+          "family_se": 0.0009765625
+        },
+        "latent_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/stored_bits_mean": {
+          "accuracy": 0.87890625,
+          "family_se": 0.012289262277904958
+        },
+        "at_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        }
+      },
+      "in_training_delays": true
+    },
+    "7": {
+      "answer_accuracy": 1.0,
+      "non_answer_token_rate": 0.0,
+      "answer_ce": 1.90685434287019e-06,
+      "constrained_answer_accuracy": 1.0,
+      "latent_rollout_steps": 7.0,
+      "latent_rollout_accuracy": 1.0,
+      "latent_rollout_teacher_state_mse": 0.0316127082624007,
+      "latent_one_step_accuracy": 1.0,
+      "latent_one_step_teacher_state_mse": 0.027425842272350565,
+      "answer_accuracy_family_se": 0.0,
+      "latent_rollout_accuracy_family_se": 0.0,
+      "latent_one_step_accuracy_family_se": 0.0,
+      "geometry": {
+        "anchor": {
+          "same_cue_different_tag_cosine": 0.9999998711224501,
+          "different_cue_same_tag_cosine": 0.8960943003100621,
+          "covariance_entropy_effective_rank": 2.8356462252983996
+        },
+        "before_query": {
+          "same_cue_different_tag_cosine": 0.9999986089502965,
+          "different_cue_same_tag_cosine": 0.896634179737744,
+          "covariance_entropy_effective_rank": 2.8136934019872637
+        },
+        "at_query": {
+          "same_cue_different_tag_cosine": 0.9999999264134213,
+          "different_cue_same_tag_cosine": 0.42694363420231163,
+          "covariance_entropy_effective_rank": 1.563355450156276
+        },
+        "latent_query": {
+          "same_cue_different_tag_cosine": 0.9999996549591254,
+          "different_cue_same_tag_cosine": 0.5370943306330321,
+          "covariance_entropy_effective_rank": 1.7893731567386315
+        }
+      },
+      "probes": {
+        "anchor/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "anchor/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "before_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/cue": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/nuisance": {
+          "accuracy": 0.255859375,
+          "family_se": 0.002723809029070407
+        },
+        "at_query/bit_0": {
+          "accuracy": 0.9453125,
+          "family_se": 0.01939854027785125
+        },
+        "at_query/bit_1": {
+          "accuracy": 0.8447265625,
+          "family_se": 0.025631259353737033
+        },
+        "at_query/bit_2": {
+          "accuracy": 0.8984375,
+          "family_se": 0.023107086991702913
+        },
+        "at_query/bit_3": {
+          "accuracy": 0.83984375,
+          "family_se": 0.026559152608674214
+        },
+        "latent_query/cue": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/nuisance": {
+          "accuracy": 0.2509765625,
+          "family_se": 0.0009765625
+        },
+        "latent_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/stored_bits_mean": {
+          "accuracy": 0.882080078125,
+          "family_se": 0.013376326240677907
+        },
+        "at_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        }
+      },
+      "in_training_delays": true
+    },
+    "8": {
+      "answer_accuracy": 1.0,
+      "non_answer_token_rate": 0.0,
+      "answer_ce": 2.748837917010416e-06,
+      "constrained_answer_accuracy": 1.0,
+      "latent_rollout_steps": 8.0,
+      "latent_rollout_accuracy": 1.0,
+      "latent_rollout_teacher_state_mse": 0.03368901216890663,
+      "latent_one_step_accuracy": 1.0,
+      "latent_one_step_teacher_state_mse": 0.027430117537733167,
+      "answer_accuracy_family_se": 0.0,
+      "latent_rollout_accuracy_family_se": 0.0,
+      "latent_one_step_accuracy_family_se": 0.0,
+      "geometry": {
+        "anchor": {
+          "same_cue_different_tag_cosine": 0.9999998548090755,
+          "different_cue_same_tag_cosine": 0.8990991985392178,
+          "covariance_entropy_effective_rank": 2.772308695406638
+        },
+        "before_query": {
+          "same_cue_different_tag_cosine": 0.9999976959827253,
+          "different_cue_same_tag_cosine": 0.8997768932781689,
+          "covariance_entropy_effective_rank": 2.7300171935170523
+        },
+        "at_query": {
+          "same_cue_different_tag_cosine": 0.9999999651002313,
+          "different_cue_same_tag_cosine": 0.42336154296027095,
+          "covariance_entropy_effective_rank": 1.5328519447009725
+        },
+        "latent_query": {
+          "same_cue_different_tag_cosine": 0.9999997236615717,
+          "different_cue_same_tag_cosine": 0.5371386636589631,
+          "covariance_entropy_effective_rank": 1.778116737752302
+        }
+      },
+      "probes": {
+        "anchor/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "anchor/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "before_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/cue": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "at_query/bit_0": {
+          "accuracy": 0.9609375,
+          "family_se": 0.01627286304263422
+        },
+        "at_query/bit_1": {
+          "accuracy": 0.8486328125,
+          "family_se": 0.028301214966663355
+        },
+        "at_query/bit_2": {
+          "accuracy": 0.8515625,
+          "family_se": 0.027928488347350813
+        },
+        "at_query/bit_3": {
+          "accuracy": 0.8486328125,
+          "family_se": 0.02505884528965186
+        },
+        "latent_query/cue": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "latent_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/stored_bits_mean": {
+          "accuracy": 0.87744140625,
+          "family_se": 0.014150607483331678
+        },
+        "at_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        }
+      },
+      "in_training_delays": true
+    },
+    "9": {
+      "answer_accuracy": 1.0,
+      "non_answer_token_rate": 0.0,
+      "answer_ce": 3.7891684011581717e-06,
+      "constrained_answer_accuracy": 1.0,
+      "latent_rollout_steps": 9.0,
+      "latent_rollout_accuracy": 1.0,
+      "latent_rollout_teacher_state_mse": 0.03704550152178854,
+      "latent_one_step_accuracy": 1.0,
+      "latent_one_step_teacher_state_mse": 0.028096985624870285,
+      "answer_accuracy_family_se": 0.0,
+      "latent_rollout_accuracy_family_se": 0.0,
+      "latent_one_step_accuracy_family_se": 0.0,
+      "geometry": {
+        "anchor": {
+          "same_cue_different_tag_cosine": 0.9999998143970595,
+          "different_cue_same_tag_cosine": 0.8993801015130671,
+          "covariance_entropy_effective_rank": 3.0568605775681754
+        },
+        "before_query": {
+          "same_cue_different_tag_cosine": 0.9999967097816193,
+          "different_cue_same_tag_cosine": 0.9026792314940646,
+          "covariance_entropy_effective_rank": 2.995209717980576
+        },
+        "at_query": {
+          "same_cue_different_tag_cosine": 0.9999999686622565,
+          "different_cue_same_tag_cosine": 0.4091313614411789,
+          "covariance_entropy_effective_rank": 1.4895027879921743
+        },
+        "latent_query": {
+          "same_cue_different_tag_cosine": 0.999999449982354,
+          "different_cue_same_tag_cosine": 0.5584925335975934,
+          "covariance_entropy_effective_rank": 1.8062062263763528
+        }
+      },
+      "probes": {
+        "anchor/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "anchor/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "before_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/cue": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/nuisance": {
+          "accuracy": 0.251953125,
+          "family_se": 0.001375619911036747
+        },
+        "at_query/bit_0": {
+          "accuracy": 0.98046875,
+          "family_se": 0.008595986645232744
+        },
+        "at_query/bit_1": {
+          "accuracy": 0.8916015625,
+          "family_se": 0.02206971366601012
+        },
+        "at_query/bit_2": {
+          "accuracy": 0.875,
+          "family_se": 0.026012943477170297
+        },
+        "at_query/bit_3": {
+          "accuracy": 0.74609375,
+          "family_se": 0.03280861841964405
+        },
+        "latent_query/cue": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/nuisance": {
+          "accuracy": 0.2509765625,
+          "family_se": 0.0009765625
+        },
+        "latent_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/stored_bits_mean": {
+          "accuracy": 0.873291015625,
+          "family_se": 0.013678721718507189
+        },
+        "at_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        }
+      },
+      "in_training_delays": true
+    },
+    "10": {
+      "answer_accuracy": 1.0,
+      "non_answer_token_rate": 0.0,
+      "answer_ce": 3.352543821999454e-06,
+      "constrained_answer_accuracy": 1.0,
+      "latent_rollout_steps": 10.0,
+      "latent_rollout_accuracy": 1.0,
+      "latent_rollout_teacher_state_mse": 0.03955070138908923,
+      "latent_one_step_accuracy": 1.0,
+      "latent_one_step_teacher_state_mse": 0.02661478886147961,
+      "answer_accuracy_family_se": 0.0,
+      "latent_rollout_accuracy_family_se": 0.0,
+      "latent_one_step_accuracy_family_se": 0.0,
+      "geometry": {
+        "anchor": {
+          "same_cue_different_tag_cosine": 0.9999998864800766,
+          "different_cue_same_tag_cosine": 0.9036203726932686,
+          "covariance_entropy_effective_rank": 2.7999748240644493
+        },
+        "before_query": {
+          "same_cue_different_tag_cosine": 0.9999979257587874,
+          "different_cue_same_tag_cosine": 0.9063414654708503,
+          "covariance_entropy_effective_rank": 2.7505674660513177
+        },
+        "at_query": {
+          "same_cue_different_tag_cosine": 0.9999999578634649,
+          "different_cue_same_tag_cosine": 0.4263222467870418,
+          "covariance_entropy_effective_rank": 1.5222338261645705
+        },
+        "latent_query": {
+          "same_cue_different_tag_cosine": 0.9999996694838306,
+          "different_cue_same_tag_cosine": 0.5592334580744481,
+          "covariance_entropy_effective_rank": 1.8649534520245574
+        }
+      },
+      "probes": {
+        "anchor/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "anchor/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "before_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/cue": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/nuisance": {
+          "accuracy": 0.2529296875,
+          "family_se": 0.0016780844644127702
+        },
+        "at_query/bit_0": {
+          "accuracy": 0.96875,
+          "family_se": 0.010739740572241729
+        },
+        "at_query/bit_1": {
+          "accuracy": 0.8876953125,
+          "family_se": 0.022901928876923876
+        },
+        "at_query/bit_2": {
+          "accuracy": 0.8984375,
+          "family_se": 0.023107086991702913
+        },
+        "at_query/bit_3": {
+          "accuracy": 0.8154296875,
+          "family_se": 0.029768165241738816
+        },
+        "latent_query/cue": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/nuisance": {
+          "accuracy": 0.2509765625,
+          "family_se": 0.0009765625
+        },
+        "latent_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/stored_bits_mean": {
+          "accuracy": 0.892578125,
+          "family_se": 0.01248206105431931
+        },
+        "at_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        }
+      },
+      "in_training_delays": true
+    },
+    "11": {
+      "answer_accuracy": 1.0,
+      "non_answer_token_rate": 0.0,
+      "answer_ce": 1.6187356998431657e-06,
+      "constrained_answer_accuracy": 1.0,
+      "latent_rollout_steps": 11.0,
+      "latent_rollout_accuracy": 0.99609375,
+      "latent_rollout_teacher_state_mse": 0.04069352749502286,
+      "latent_one_step_accuracy": 1.0,
+      "latent_one_step_teacher_state_mse": 0.02683763048844412,
+      "answer_accuracy_family_se": 0.0,
+      "latent_rollout_accuracy_family_se": 0.00390625,
+      "latent_one_step_accuracy_family_se": 0.0,
+      "geometry": {
+        "anchor": {
+          "same_cue_different_tag_cosine": 0.9999998627822752,
+          "different_cue_same_tag_cosine": 0.903257455968517,
+          "covariance_entropy_effective_rank": 3.036236833464359
+        },
+        "before_query": {
+          "same_cue_different_tag_cosine": 0.9999977342062799,
+          "different_cue_same_tag_cosine": 0.9067539098637556,
+          "covariance_entropy_effective_rank": 2.9941267298292025
+        },
+        "at_query": {
+          "same_cue_different_tag_cosine": 0.999999965689967,
+          "different_cue_same_tag_cosine": 0.40662026858298544,
+          "covariance_entropy_effective_rank": 1.4343668662896585
+        },
+        "latent_query": {
+          "same_cue_different_tag_cosine": 0.9999995184585727,
+          "different_cue_same_tag_cosine": 0.5397135327549644,
+          "covariance_entropy_effective_rank": 1.7534583661672485
+        }
+      },
+      "probes": {
+        "anchor/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "anchor/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "before_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/cue": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/nuisance": {
+          "accuracy": 0.2529296875,
+          "family_se": 0.0016780844644127702
+        },
+        "at_query/bit_0": {
+          "accuracy": 0.953125,
+          "family_se": 0.012932360185234167
+        },
+        "at_query/bit_1": {
+          "accuracy": 0.9169921875,
+          "family_se": 0.02057799611779856
+        },
+        "at_query/bit_2": {
+          "accuracy": 0.8359375,
+          "family_se": 0.028338469734266195
+        },
+        "at_query/bit_3": {
+          "accuracy": 0.79296875,
+          "family_se": 0.02746650594821709
+        },
+        "latent_query/cue": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "latent_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/stored_bits_mean": {
+          "accuracy": 0.874755859375,
+          "family_se": 0.012029868281701606
+        },
+        "at_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        }
+      },
+      "in_training_delays": true
+    },
+    "12": {
+      "answer_accuracy": 1.0,
+      "non_answer_token_rate": 0.0,
+      "answer_ce": 5.144090151482095e-06,
+      "constrained_answer_accuracy": 1.0,
+      "latent_rollout_steps": 12.0,
+      "latent_rollout_accuracy": 0.99609375,
+      "latent_rollout_teacher_state_mse": 0.04261527713970281,
+      "latent_one_step_accuracy": 1.0,
+      "latent_one_step_teacher_state_mse": 0.026673564861994237,
+      "answer_accuracy_family_se": 0.0,
+      "latent_rollout_accuracy_family_se": 0.00390625,
+      "latent_one_step_accuracy_family_se": 0.0,
+      "geometry": {
+        "anchor": {
+          "same_cue_different_tag_cosine": 0.9999998925390413,
+          "different_cue_same_tag_cosine": 0.8997211786789238,
+          "covariance_entropy_effective_rank": 2.998582105680324
+        },
+        "before_query": {
+          "same_cue_different_tag_cosine": 0.9999992314774323,
+          "different_cue_same_tag_cosine": 0.9033288994186506,
+          "covariance_entropy_effective_rank": 2.9906533154050843
+        },
+        "at_query": {
+          "same_cue_different_tag_cosine": 0.999999931962387,
+          "different_cue_same_tag_cosine": 0.43181070881898265,
+          "covariance_entropy_effective_rank": 1.5142940944823493
+        },
+        "latent_query": {
+          "same_cue_different_tag_cosine": 0.9999997505867908,
+          "different_cue_same_tag_cosine": 0.5604841619024109,
+          "covariance_entropy_effective_rank": 1.916834991988598
+        }
+      },
+      "probes": {
+        "anchor/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "anchor/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "before_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/cue": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/nuisance": {
+          "accuracy": 0.2509765625,
+          "family_se": 0.0009765625
+        },
+        "at_query/bit_0": {
+          "accuracy": 0.9453125,
+          "family_se": 0.013847603432252425
+        },
+        "at_query/bit_1": {
+          "accuracy": 0.91796875,
+          "family_se": 0.020585475543065637
+        },
+        "at_query/bit_2": {
+          "accuracy": 0.82421875,
+          "family_se": 0.031171083302311862
+        },
+        "at_query/bit_3": {
+          "accuracy": 0.8720703125,
+          "family_se": 0.02216071337907928
+        },
+        "latent_query/cue": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/nuisance": {
+          "accuracy": 0.2509765625,
+          "family_se": 0.0009765625
+        },
+        "latent_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/stored_bits_mean": {
+          "accuracy": 0.889892578125,
+          "family_se": 0.012284201050070746
+        },
+        "at_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        }
+      },
+      "in_training_delays": true
+    },
+    "13": {
+      "answer_accuracy": 1.0,
+      "non_answer_token_rate": 0.0,
+      "answer_ce": 3.7141999063572406e-06,
+      "constrained_answer_accuracy": 1.0,
+      "latent_rollout_steps": 13.0,
+      "latent_rollout_accuracy": 0.98046875,
+      "latent_rollout_teacher_state_mse": 0.04936202766839415,
+      "latent_one_step_accuracy": 1.0,
+      "latent_one_step_teacher_state_mse": 0.025765664089703932,
+      "answer_accuracy_family_se": 0.0,
+      "latent_rollout_accuracy_family_se": 0.008595986645232744,
+      "latent_one_step_accuracy_family_se": 0.0,
+      "geometry": {
+        "anchor": {
+          "same_cue_different_tag_cosine": 0.9999998669374919,
+          "different_cue_same_tag_cosine": 0.8968950554752859,
+          "covariance_entropy_effective_rank": 2.7534823446539423
+        },
+        "before_query": {
+          "same_cue_different_tag_cosine": 0.9999997836774392,
+          "different_cue_same_tag_cosine": 0.9030722433288874,
+          "covariance_entropy_effective_rank": 2.746334139276202
+        },
+        "at_query": {
+          "same_cue_different_tag_cosine": 0.9999999467248019,
+          "different_cue_same_tag_cosine": 0.4241419790602563,
+          "covariance_entropy_effective_rank": 1.5386670764440304
+        },
+        "latent_query": {
+          "same_cue_different_tag_cosine": 0.9999994998805525,
+          "different_cue_same_tag_cosine": 0.5736952375569235,
+          "covariance_entropy_effective_rank": 1.951138171406422
+        }
+      },
+      "probes": {
+        "anchor/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "anchor/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "before_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/cue": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/nuisance": {
+          "accuracy": 0.2529296875,
+          "family_se": 0.0016780844644127702
+        },
+        "at_query/bit_0": {
+          "accuracy": 0.953125,
+          "family_se": 0.012932360185234167
+        },
+        "at_query/bit_1": {
+          "accuracy": 0.7939453125,
+          "family_se": 0.030959210664592604
+        },
+        "at_query/bit_2": {
+          "accuracy": 0.8203125,
+          "family_se": 0.03024179492336736
+        },
+        "at_query/bit_3": {
+          "accuracy": 0.875,
+          "family_se": 0.023529592692680946
+        },
+        "latent_query/cue": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "latent_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/stored_bits_mean": {
+          "accuracy": 0.860595703125,
+          "family_se": 0.01296438360973855
+        },
+        "at_query/selected_bit_given_query": {
+          "accuracy": 0.9765625,
+          "family_se": 0.009378075283008743
+        },
+        "latent_query/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        }
+      },
+      "in_training_delays": true
+    },
+    "14": {
+      "answer_accuracy": 1.0,
+      "non_answer_token_rate": 0.0,
+      "answer_ce": 4.652102915614353e-06,
+      "constrained_answer_accuracy": 1.0,
+      "latent_rollout_steps": 14.0,
+      "latent_rollout_accuracy": 0.98828125,
+      "latent_rollout_teacher_state_mse": 0.05964589925133623,
+      "latent_one_step_accuracy": 1.0,
+      "latent_one_step_teacher_state_mse": 0.02836628194199875,
+      "answer_accuracy_family_se": 0.0,
+      "latent_rollout_accuracy_family_se": 0.006712337857651081,
+      "latent_one_step_accuracy_family_se": 0.0,
+      "geometry": {
+        "anchor": {
+          "same_cue_different_tag_cosine": 0.9999998323465499,
+          "different_cue_same_tag_cosine": 0.9005498550627239,
+          "covariance_entropy_effective_rank": 2.8548055851967216
+        },
+        "before_query": {
+          "same_cue_different_tag_cosine": 0.9999999264766517,
+          "different_cue_same_tag_cosine": 0.9072526650109185,
+          "covariance_entropy_effective_rank": 2.8923576799127133
+        },
+        "at_query": {
+          "same_cue_different_tag_cosine": 0.9999999674806416,
+          "different_cue_same_tag_cosine": 0.40216768718640106,
+          "covariance_entropy_effective_rank": 1.4402658422545875
+        },
+        "latent_query": {
+          "same_cue_different_tag_cosine": 0.9999992179519456,
+          "different_cue_same_tag_cosine": 0.5995357395194756,
+          "covariance_entropy_effective_rank": 1.9845720699672629
+        }
+      },
+      "probes": {
+        "anchor/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "anchor/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "before_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/cue": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/nuisance": {
+          "accuracy": 0.2509765625,
+          "family_se": 0.0009765625
+        },
+        "at_query/bit_0": {
+          "accuracy": 0.97265625,
+          "family_se": 0.011511871426815857
+        },
+        "at_query/bit_1": {
+          "accuracy": 0.86328125,
+          "family_se": 0.0252417224911139
+        },
+        "at_query/bit_2": {
+          "accuracy": 0.81640625,
+          "family_se": 0.03179693319051921
+        },
+        "at_query/bit_3": {
+          "accuracy": 0.8603515625,
+          "family_se": 0.022037025342708703
+        },
+        "latent_query/cue": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "latent_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/stored_bits_mean": {
+          "accuracy": 0.878173828125,
+          "family_se": 0.013724894750127607
+        },
+        "at_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        }
+      },
+      "in_training_delays": true
+    },
+    "15": {
+      "answer_accuracy": 1.0,
+      "non_answer_token_rate": 0.0,
+      "answer_ce": 1.24932330842209e-05,
+      "constrained_answer_accuracy": 1.0,
+      "latent_rollout_steps": 15.0,
+      "latent_rollout_accuracy": 0.96484375,
+      "latent_rollout_teacher_state_mse": 0.05967046518344432,
+      "latent_one_step_accuracy": 1.0,
+      "latent_one_step_teacher_state_mse": 0.023501153918914497,
+      "answer_accuracy_family_se": 0.0,
+      "latent_rollout_accuracy_family_se": 0.011343652387814554,
+      "latent_one_step_accuracy_family_se": 0.0,
+      "geometry": {
+        "anchor": {
+          "same_cue_different_tag_cosine": 0.9999998677831531,
+          "different_cue_same_tag_cosine": 0.9081762901988664,
+          "covariance_entropy_effective_rank": 2.7787809318499503
+        },
+        "before_query": {
+          "same_cue_different_tag_cosine": 0.9999999374077021,
+          "different_cue_same_tag_cosine": 0.9158553165744571,
+          "covariance_entropy_effective_rank": 2.893342522649956
+        },
+        "at_query": {
+          "same_cue_different_tag_cosine": 0.9999999803285258,
+          "different_cue_same_tag_cosine": 0.4199805016600041,
+          "covariance_entropy_effective_rank": 1.4873855750657377
+        },
+        "latent_query": {
+          "same_cue_different_tag_cosine": 0.9999993324807545,
+          "different_cue_same_tag_cosine": 0.5914793636110653,
+          "covariance_entropy_effective_rank": 1.956403940749201
+        }
+      },
+      "probes": {
+        "anchor/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "anchor/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "before_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/cue": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "at_query/bit_0": {
+          "accuracy": 0.9765625,
+          "family_se": 0.012225548823888259
+        },
+        "at_query/bit_1": {
+          "accuracy": 0.82421875,
+          "family_se": 0.02635935447043294
+        },
+        "at_query/bit_2": {
+          "accuracy": 0.81640625,
+          "family_se": 0.029799554766126127
+        },
+        "at_query/bit_3": {
+          "accuracy": 0.8359375,
+          "family_se": 0.022259607515013397
+        },
+        "latent_query/cue": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/nuisance": {
+          "accuracy": 0.2490234375,
+          "family_se": 0.0009765625
+        },
+        "latent_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/stored_bits_mean": {
+          "accuracy": 0.86328125,
+          "family_se": 0.013473809611989395
+        },
+        "at_query/selected_bit_given_query": {
+          "accuracy": 0.9921875,
+          "family_se": 0.005502479644146988
+        },
+        "latent_query/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        }
+      },
+      "in_training_delays": true
+    },
+    "16": {
+      "answer_accuracy": 1.0,
+      "non_answer_token_rate": 0.0,
+      "answer_ce": 1.5699244890032826e-05,
+      "constrained_answer_accuracy": 1.0,
+      "latent_rollout_steps": 16.0,
+      "latent_rollout_accuracy": 0.9375,
+      "latent_rollout_teacher_state_mse": 0.07522974256426096,
+      "latent_one_step_accuracy": 1.0,
+      "latent_one_step_teacher_state_mse": 0.025565599731635302,
+      "answer_accuracy_family_se": 0.0,
+      "latent_rollout_accuracy_family_se": 0.014673279051058636,
+      "latent_one_step_accuracy_family_se": 0.0,
+      "geometry": {
+        "anchor": {
+          "same_cue_different_tag_cosine": 0.9999998696447872,
+          "different_cue_same_tag_cosine": 0.9068010058673788,
+          "covariance_entropy_effective_rank": 3.007587436400192
+        },
+        "before_query": {
+          "same_cue_different_tag_cosine": 0.9999998813475125,
+          "different_cue_same_tag_cosine": 0.9228286729481274,
+          "covariance_entropy_effective_rank": 3.25412762416179
+        },
+        "at_query": {
+          "same_cue_different_tag_cosine": 0.9999999857289588,
+          "different_cue_same_tag_cosine": 0.41695249817414104,
+          "covariance_entropy_effective_rank": 1.5010850079868703
+        },
+        "latent_query": {
+          "same_cue_different_tag_cosine": 0.9999994144277821,
+          "different_cue_same_tag_cosine": 0.6149518461036498,
+          "covariance_entropy_effective_rank": 2.075904825389936
+        }
+      },
+      "probes": {
+        "anchor/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "anchor/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "before_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/cue": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/nuisance": {
+          "accuracy": 0.2509765625,
+          "family_se": 0.0009765625
+        },
+        "at_query/bit_0": {
+          "accuracy": 0.9765625,
+          "family_se": 0.012225548823888259
+        },
+        "at_query/bit_1": {
+          "accuracy": 0.84375,
+          "family_se": 0.026452629998891745
+        },
+        "at_query/bit_2": {
+          "accuracy": 0.83984375,
+          "family_se": 0.02824291432090694
+        },
+        "at_query/bit_3": {
+          "accuracy": 0.8212890625,
+          "family_se": 0.027510078129011906
+        },
+        "latent_query/cue": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "latent_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "at_query/stored_bits_mean": {
+          "accuracy": 0.870361328125,
+          "family_se": 0.012240722299903906
+        },
+        "at_query/selected_bit_given_query": {
+          "accuracy": 0.98828125,
+          "family_se": 0.006712337857651081
+        },
+        "latent_query/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        }
+      },
+      "in_training_delays": true
+    },
+    "24": {
+      "answer_accuracy": 0.8798828125,
+      "non_answer_token_rate": 0.0,
+      "answer_ce": 1.118853583889031,
+      "constrained_answer_accuracy": 0.8798828125,
+      "latent_rollout_steps": 24.0,
+      "latent_rollout_accuracy": 0.8671875,
+      "latent_rollout_teacher_state_mse": 0.16283088293857872,
+      "latent_one_step_accuracy": 0.89453125,
+      "latent_one_step_teacher_state_mse": 0.07333237159764394,
+      "answer_accuracy_family_se": 0.01887886041861192,
+      "latent_rollout_accuracy_family_se": 0.019595735082291614,
+      "latent_one_step_accuracy_family_se": 0.01810092392766018,
+      "geometry": {
+        "anchor": {
+          "same_cue_different_tag_cosine": 0.9999998491602411,
+          "different_cue_same_tag_cosine": 0.8957752699558474,
+          "covariance_entropy_effective_rank": 2.8952968322901165
+        },
+        "before_query": {
+          "same_cue_different_tag_cosine": 0.9999996538955654,
+          "different_cue_same_tag_cosine": 0.9401232525511494,
+          "covariance_entropy_effective_rank": 3.554654352394276
+        },
+        "at_query": {
+          "same_cue_different_tag_cosine": 0.9999986470940762,
+          "different_cue_same_tag_cosine": 0.5888315944683393,
+          "covariance_entropy_effective_rank": 1.4429340010663194
+        },
+        "latent_query": {
+          "same_cue_different_tag_cosine": 0.9999986708114891,
+          "different_cue_same_tag_cosine": 0.6379824756038834,
+          "covariance_entropy_effective_rank": 2.431438555685549
+        }
+      },
+      "probes": {
+        "anchor/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "anchor/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "before_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_3": {
+          "accuracy": 0.76953125,
+          "family_se": 0.028765585337184544
+        },
+        "at_query/cue": {
+          "accuracy": 0.890625,
+          "family_se": 0.018341598813823294
+        },
+        "at_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "at_query/bit_0": {
+          "accuracy": 0.77734375,
+          "family_se": 0.03027951405074253
+        },
+        "at_query/bit_1": {
+          "accuracy": 0.69140625,
+          "family_se": 0.03766413135903978
+        },
+        "at_query/bit_2": {
+          "accuracy": 0.7109375,
+          "family_se": 0.03745460465933405
+        },
+        "at_query/bit_3": {
+          "accuracy": 0.5888671875,
+          "family_se": 0.02304053357430124
+        },
+        "latent_query/cue": {
+          "accuracy": 0.890625,
+          "family_se": 0.018341598813823294
+        },
+        "latent_query/nuisance": {
+          "accuracy": 0.2509765625,
+          "family_se": 0.0009765625
+        },
+        "latent_query/bit_0": {
+          "accuracy": 0.94921875,
+          "family_se": 0.01340228257925319
+        },
+        "latent_query/bit_1": {
+          "accuracy": 0.94921875,
+          "family_se": 0.01340228257925319
+        },
+        "latent_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "latent_query/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/stored_bits_mean": {
+          "accuracy": 0.9423828125,
+          "family_se": 0.007191396334296136
+        },
+        "before_query/selected_bit_given_query": {
+          "accuracy": 0.9375,
+          "family_se": 0.014673279051058636
+        },
+        "at_query/stored_bits_mean": {
+          "accuracy": 0.692138671875,
+          "family_se": 0.018695485220634928
+        },
+        "at_query/selected_bit_given_query": {
+          "accuracy": 0.859375,
+          "family_se": 0.0199481827512869
+        },
+        "latent_query/stored_bits_mean": {
+          "accuracy": 0.974609375,
+          "family_se": 0.004462568984984222
+        },
+        "latent_query/selected_bit_given_query": {
+          "accuracy": 0.96875,
+          "family_se": 0.010739740572241729
+        }
+      },
+      "in_training_delays": false
+    },
+    "32": {
+      "answer_accuracy": 0.8203125,
+      "non_answer_token_rate": 0.0,
+      "answer_ce": 1.5506443964648042,
+      "constrained_answer_accuracy": 0.8203125,
+      "latent_rollout_steps": 32.0,
+      "latent_rollout_accuracy": 0.87109375,
+      "latent_rollout_teacher_state_mse": 0.21751310490071774,
+      "latent_one_step_accuracy": 0.8515625,
+      "latent_one_step_teacher_state_mse": 0.09567480173427612,
+      "answer_accuracy_family_se": 0.02128844874458417,
+      "latent_rollout_accuracy_family_se": 0.019407828542821047,
+      "latent_one_step_accuracy_family_se": 0.020270815799546246,
+      "geometry": {
+        "anchor": {
+          "same_cue_different_tag_cosine": 0.9999998369033634,
+          "different_cue_same_tag_cosine": 0.9008955662888639,
+          "covariance_entropy_effective_rank": 2.8843454041231356
+        },
+        "before_query": {
+          "same_cue_different_tag_cosine": 0.9999997141909597,
+          "different_cue_same_tag_cosine": 0.9420622568812844,
+          "covariance_entropy_effective_rank": 3.0507268487899544
+        },
+        "at_query": {
+          "same_cue_different_tag_cosine": 0.9999994791450842,
+          "different_cue_same_tag_cosine": 0.7323492561197821,
+          "covariance_entropy_effective_rank": 1.813881601210601
+        },
+        "latent_query": {
+          "same_cue_different_tag_cosine": 0.9999973586071101,
+          "different_cue_same_tag_cosine": 0.613561864540616,
+          "covariance_entropy_effective_rank": 2.7657435533837322
+        }
+      },
+      "probes": {
+        "anchor/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "anchor/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "before_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_3": {
+          "accuracy": 0.548828125,
+          "family_se": 0.03647915303260555
+        },
+        "at_query/cue": {
+          "accuracy": 0.83984375,
+          "family_se": 0.020701877237321115
+        },
+        "at_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "at_query/bit_0": {
+          "accuracy": 0.79296875,
+          "family_se": 0.03305670224291397
+        },
+        "at_query/bit_1": {
+          "accuracy": 0.6796875,
+          "family_se": 0.039111681637356996
+        },
+        "at_query/bit_2": {
+          "accuracy": 0.734375,
+          "family_se": 0.03839864041382091
+        },
+        "at_query/bit_3": {
+          "accuracy": 0.48828125,
+          "family_se": 0.02317717549157413
+        },
+        "latent_query/cue": {
+          "accuracy": 0.90234375,
+          "family_se": 0.017589228503208734
+        },
+        "latent_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "latent_query/bit_0": {
+          "accuracy": 0.8671875,
+          "family_se": 0.02110707420385048
+        },
+        "latent_query/bit_1": {
+          "accuracy": 0.83984375,
+          "family_se": 0.022137828917502506
+        },
+        "latent_query/bit_2": {
+          "accuracy": 0.94921875,
+          "family_se": 0.01340228257925319
+        },
+        "latent_query/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/stored_bits_mean": {
+          "accuracy": 0.88720703125,
+          "family_se": 0.009119788258151388
+        },
+        "before_query/selected_bit_given_query": {
+          "accuracy": 0.8828125,
+          "family_se": 0.018794546001423027
+        },
+        "at_query/stored_bits_mean": {
+          "accuracy": 0.673828125,
+          "family_se": 0.019273489826964734
+        },
+        "at_query/selected_bit_given_query": {
+          "accuracy": 0.828125,
+          "family_se": 0.023813825861573653
+        },
+        "latent_query/stored_bits_mean": {
+          "accuracy": 0.9140625,
+          "family_se": 0.010165000394572226
+        },
+        "latent_query/selected_bit_given_query": {
+          "accuracy": 0.92578125,
+          "family_se": 0.01577423198984935
+        }
+      },
+      "in_training_delays": false
+    },
+    "48": {
+      "answer_accuracy": 0.83984375,
+      "non_answer_token_rate": 0.0,
+      "answer_ce": 1.2030115890044613,
+      "constrained_answer_accuracy": 0.83984375,
+      "latent_rollout_steps": 48.0,
+      "latent_rollout_accuracy": 0.775390625,
+      "latent_rollout_teacher_state_mse": 0.39734401693567634,
+      "latent_one_step_accuracy": 0.90234375,
+      "latent_one_step_teacher_state_mse": 0.08822017977945507,
+      "answer_accuracy_family_se": 0.020701877237321115,
+      "latent_rollout_accuracy_family_se": 0.021981924376813504,
+      "latent_one_step_accuracy_family_se": 0.017589228503208734,
+      "geometry": {
+        "anchor": {
+          "same_cue_different_tag_cosine": 0.99999989665392,
+          "different_cue_same_tag_cosine": 0.8924638580262876,
+          "covariance_entropy_effective_rank": 2.848834715766964
+        },
+        "before_query": {
+          "same_cue_different_tag_cosine": 0.999999932621602,
+          "different_cue_same_tag_cosine": 0.9402657161740731,
+          "covariance_entropy_effective_rank": 3.355287403586842
+        },
+        "at_query": {
+          "same_cue_different_tag_cosine": 0.9999998374011491,
+          "different_cue_same_tag_cosine": 0.7022278631950153,
+          "covariance_entropy_effective_rank": 1.618640356747579
+        },
+        "latent_query": {
+          "same_cue_different_tag_cosine": 0.9999985683206418,
+          "different_cue_same_tag_cosine": 0.6259922389106258,
+          "covariance_entropy_effective_rank": 3.1525605873388467
+        }
+      },
+      "probes": {
+        "anchor/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "anchor/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "before_query/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_3": {
+          "accuracy": 0.703125,
+          "family_se": 0.03109583033736322
+        },
+        "at_query/cue": {
+          "accuracy": 0.857421875,
+          "family_se": 0.019935379763398053
+        },
+        "at_query/nuisance": {
+          "accuracy": 0.2509765625,
+          "family_se": 0.0009765625
+        },
+        "at_query/bit_0": {
+          "accuracy": 0.75390625,
+          "family_se": 0.03418594835093874
+        },
+        "at_query/bit_1": {
+          "accuracy": 0.66796875,
+          "family_se": 0.0381333264069857
+        },
+        "at_query/bit_2": {
+          "accuracy": 0.68359375,
+          "family_se": 0.0391654033375128
+        },
+        "at_query/bit_3": {
+          "accuracy": 0.5771484375,
+          "family_se": 0.023697341357873117
+        },
+        "latent_query/cue": {
+          "accuracy": 0.7587890625,
+          "family_se": 0.02210507146764145
+        },
+        "latent_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "latent_query/bit_0": {
+          "accuracy": 0.83203125,
+          "family_se": 0.026176396475985988
+        },
+        "latent_query/bit_1": {
+          "accuracy": 0.7646484375,
+          "family_se": 0.024710005041362535
+        },
+        "latent_query/bit_2": {
+          "accuracy": 0.87890625,
+          "family_se": 0.019007495146380157
+        },
+        "latent_query/bit_3": {
+          "accuracy": 0.98046875,
+          "family_se": 0.008595986645232744
+        },
+        "anchor/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/stored_bits_mean": {
+          "accuracy": 0.92578125,
+          "family_se": 0.007773957584340805
+        },
+        "before_query/selected_bit_given_query": {
+          "accuracy": 0.91015625,
+          "family_se": 0.01703400387690011
+        },
+        "at_query/stored_bits_mean": {
+          "accuracy": 0.670654296875,
+          "family_se": 0.020854827476058067
+        },
+        "at_query/selected_bit_given_query": {
+          "accuracy": 0.79296875,
+          "family_se": 0.02185378875302204
+        },
+        "latent_query/stored_bits_mean": {
+          "accuracy": 0.864013671875,
+          "family_se": 0.010073516486824424
+        },
+        "latent_query/selected_bit_given_query": {
+          "accuracy": 0.8671875,
+          "family_se": 0.019595735082291614
+        }
+      },
+      "in_training_delays": false
+    },
+    "64": {
+      "answer_accuracy": 0.6640625,
+      "non_answer_token_rate": 0.0,
+      "answer_ce": 3.1203555408865213,
+      "constrained_answer_accuracy": 0.6640625,
+      "latent_rollout_steps": 64.0,
+      "latent_rollout_accuracy": 0.640625,
+      "latent_rollout_teacher_state_mse": 0.8048468921333551,
+      "latent_one_step_accuracy": 0.859375,
+      "latent_one_step_teacher_state_mse": 0.22015703469514847,
+      "answer_accuracy_family_se": 0.0208320517158283,
+      "latent_rollout_accuracy_family_se": 0.026561414405792107,
+      "latent_one_step_accuracy_family_se": 0.0199481827512869,
+      "geometry": {
+        "anchor": {
+          "same_cue_different_tag_cosine": 0.9999998633807298,
+          "different_cue_same_tag_cosine": 0.9015299078585379,
+          "covariance_entropy_effective_rank": 2.8638686303618925
+        },
+        "before_query": {
+          "same_cue_different_tag_cosine": 0.9999999657567823,
+          "different_cue_same_tag_cosine": 0.9435693965514655,
+          "covariance_entropy_effective_rank": 2.7280542122431015
+        },
+        "at_query": {
+          "same_cue_different_tag_cosine": 0.9999998717779061,
+          "different_cue_same_tag_cosine": 0.8172179120035163,
+          "covariance_entropy_effective_rank": 1.5415876320886324
+        },
+        "latent_query": {
+          "same_cue_different_tag_cosine": 0.9999971588553934,
+          "different_cue_same_tag_cosine": 0.5946436104051387,
+          "covariance_entropy_effective_rank": 2.7943654785692402
+        }
+      },
+      "probes": {
+        "anchor/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "anchor/bit_0": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_1": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/bit_3": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "before_query/bit_0": {
+          "accuracy": 0.7109375,
+          "family_se": 0.031180717983499598
+        },
+        "before_query/bit_1": {
+          "accuracy": 0.95703125,
+          "family_se": 0.012435047474632265
+        },
+        "before_query/bit_2": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/bit_3": {
+          "accuracy": 0.6640625,
+          "family_se": 0.03423687128037399
+        },
+        "at_query/cue": {
+          "accuracy": 0.669921875,
+          "family_se": 0.020923409759323882
+        },
+        "at_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "at_query/bit_0": {
+          "accuracy": 0.609375,
+          "family_se": 0.03370636396078184
+        },
+        "at_query/bit_1": {
+          "accuracy": 0.625,
+          "family_se": 0.03882184728695497
+        },
+        "at_query/bit_2": {
+          "accuracy": 0.58203125,
+          "family_se": 0.03317280560460044
+        },
+        "at_query/bit_3": {
+          "accuracy": 0.5390625,
+          "family_se": 0.03745460465933405
+        },
+        "latent_query/cue": {
+          "accuracy": 0.5859375,
+          "family_se": 0.026660743516126423
+        },
+        "latent_query/nuisance": {
+          "accuracy": 0.25,
+          "family_se": 0.0
+        },
+        "latent_query/bit_0": {
+          "accuracy": 0.75390625,
+          "family_se": 0.028815663283704274
+        },
+        "latent_query/bit_1": {
+          "accuracy": 0.65625,
+          "family_se": 0.02814276560513397
+        },
+        "latent_query/bit_2": {
+          "accuracy": 0.81640625,
+          "family_se": 0.024092212934927127
+        },
+        "latent_query/bit_3": {
+          "accuracy": 0.91796875,
+          "family_se": 0.016430837874418132
+        },
+        "anchor/stored_bits_mean": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "anchor/selected_bit_given_query": {
+          "accuracy": 1.0,
+          "family_se": 0.0
+        },
+        "before_query/stored_bits_mean": {
+          "accuracy": 0.8330078125,
+          "family_se": 0.011868696504016252
+        },
+        "before_query/selected_bit_given_query": {
+          "accuracy": 0.85546875,
+          "family_se": 0.02011313332313767
+        },
+        "at_query/stored_bits_mean": {
+          "accuracy": 0.5888671875,
+          "family_se": 0.01956639769318091
+        },
+        "at_query/selected_bit_given_query": {
+          "accuracy": 0.6875,
+          "family_se": 0.021479481144483458
+        },
+        "latent_query/stored_bits_mean": {
+          "accuracy": 0.7861328125,
+          "family_se": 0.010108329154415901
+        },
+        "latent_query/selected_bit_given_query": {
+          "accuracy": 0.8125,
+          "family_se": 0.021479481144483458
+        }
+      },
+      "in_training_delays": false
+    }
+  }
+}

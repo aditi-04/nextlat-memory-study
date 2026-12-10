@@ -1,0 +1,44 @@
+{
+  "device": "CPU",
+  "purpose": "End-to-end execution check on released Manhattan routes",
+  "algorithms": {
+    "gpt": {
+      "status": "completed",
+      "checkpoints": [
+        {
+          "step": 1,
+          "training_tokens": 1024,
+          "legal_turn_targets": 26284,
+          "distinguishing_suffix_count": 10,
+          "suffix_samples_per_pair": 1
+        },
+        {
+          "step": 2,
+          "training_tokens": 2048,
+          "legal_turn_targets": 26284,
+          "distinguishing_suffix_count": 10,
+          "suffix_samples_per_pair": 1
+        }
+      ]
+    },
+    "nextlat": {
+      "status": "completed",
+      "checkpoints": [
+        {
+          "step": 1,
+          "training_tokens": 1024,
+          "legal_turn_targets": 26284,
+          "distinguishing_suffix_count": 10,
+          "suffix_samples_per_pair": 1
+        },
+        {
+          "step": 2,
+          "training_tokens": 2048,
+          "legal_turn_targets": 26284,
+          "distinguishing_suffix_count": 10,
+          "suffix_samples_per_pair": 1
+        }
+      ]
+    }
+  }
+}

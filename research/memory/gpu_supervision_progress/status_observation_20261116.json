@@ -1,0 +1,29 @@
+{
+  "observed_at_utc": "2026-11-16T17:48:10.748343+00:00",
+  "source": "Fresh OOD status.json viewer, refreshed Interactive Sessions dashboard, Active Jobs details, and visible terminal output",
+  "completed_by_budget": {
+    "500": 40,
+    "2000": 40,
+    "6000": 37
+  },
+  "planned_models": 40,
+  "original_resume_job": {
+    "id": 33707,
+    "state": "Completed"
+  },
+  "new_job": {
+    "id": 34328,
+    "state": "PENDING",
+    "reason": "Priority",
+    "gpus": 1,
+    "partition": "c12m85-a100-1",
+    "requested_hours": 1
+  },
+  "unfinished_runs": [
+    "response_nextlat1/seed1244/nextlat",
+    "response_nextlat01/seed1244/nextlat",
+    "response_nextlat10/seed1244/nextlat"
+  ],
+  "operational_note": "No active training confirmed. New GPU allocation is queued; the study launcher must be resumed in it when ready. Saved running label is stale after process termination.",
+  "results_note": "No complete five-seed final aggregate has been retrieved yet."
+}

@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-16T21:45:38.914522+00:00",
+  "scope": "Partial GPU comparison: all four completed matched seed pairs for response supervision, NTP vs NextLat lambda=1, 6000 updates. Not the full five-seed/40-model result.",
+  "selection": "Seeds 1240\u20131243 selected by paired completion before inspecting their metric values; all four retained, including learning-gate failures. Seed 1244 NextLat remained unfinished at the last verified study-status check.",
+  "sources": [
+    {
+      "file": "raw/gpu_response_ntp_seed1240_results.json",
+      "sha256": "581cdee57b2263a651578a2aad7f26b318f42edfa4a463658a21dd3da2381d10",
+      "remote_path": "reproduction/gpu_supervision_v1/step_6000/response_ntp/seed1240/gpt/results.json"
+    },
+    {
+      "file": "raw/gpu_response_ntp_seed1241_results.json",
+      "sha256": "9778985baaeebef78d4854a788705eae81a00478f9f4b7f3b47ea827fbc04ce4",
+      "remote_path": "reproduction/gpu_supervision_v1/step_6000/response_ntp/seed1241/gpt/results.json"
+    },
+    {
+      "file": "raw/gpu_response_ntp_seed1242_results.json",
+      "sha256": "8bfd42f8ed6d0546eeeaaf2f3bb9f9691f83b35b52124d5498445d39e5120cbe",
+      "remote_path": "reproduction/gpu_supervision_v1/step_6000/response_ntp/seed1242/gpt/results.json"
+    },
+    {
+      "file": "raw/gpu_response_ntp_seed1243_results.json",
+      "sha256": "ab1a2f1a17d6f1bd5663d6b1dd75c37e7643e57ccfab6639106500b181d4967b",
+      "remote_path": "reproduction/gpu_supervision_v1/step_6000/response_ntp/seed1243/gpt/results.json"
+    },
+    {
+      "file": "raw/gpu_response_nextlat1_seed1240_results.json",
+      "sha256": "a9c2f4f75abe9a89e83c8ebd9cc36a919b4cc2835871e6770addb48899b16d93",
+      "remote_path": "reproduction/gpu_supervision_v1/step_6000/response_nextlat1/seed1240/nextlat/results.json"
+    },
+    {
+      "file": "raw/gpu_response_nextlat1_seed1241_results.json",
+      "sha256": "85367850d45c7d2a8c1810cbf83658e07b1fc7312307a2f02c0087b24ade03e2",
+      "remote_path": "reproduction/gpu_supervision_v1/step_6000/response_nextlat1/seed1241/nextlat/results.json"
+    },
+    {
+      "file": "raw/gpu_response_nextlat1_seed1242_results.json",
+      "sha256": "c57b24ec0b93fd02b9c5a5b8e24f68057b3bf342a40bc0dd01f3c6140c076d0a",
+      "remote_path": "reproduction/gpu_supervision_v1/step_6000/response_nextlat1/seed1242/nextlat/results.json"
+    },
+    {
+      "file": "raw/gpu_response_nextlat1_seed1243_results.json",
+      "sha256": "dfe7cda407b32f7060a074349a4d72e2541769ba5bb9db1f0ac6cc062fc7a536",
+      "remote_path": "reproduction/gpu_supervision_v1/step_6000/response_nextlat1/seed1243/nextlat/results.json"
+    }
+  ],
+  "matched_training_digests_all_pairs": true,
+  "learning_gate": ">=95% native answer accuracy at every trained delay 4\u201316",
+  "probe": "Single before-query state; four stored binary values decoded separately with the existing standardized logistic-regression probe. Chance 50%. Not the affine/ridge/official-CE probe suite.",
+  "uncertainty": "Mean +/- sample standard deviation across four training seeds, not standard errors or significance tests.",
+  "limitations": [
+    "Final seed and other lambda/supervision cells are not included in this scoped comparison.",
+    "Each method has one training-gate failure, on different seeds. Only two pairs pass the gate for both methods; no failures are discarded.",
+    "New training seeds do not guarantee fresh evaluation-family partitions.",
+    "These downloads contain recorded metrics, not checkpoints or cached features; output-head refit results were not downloaded in this comparison."
+  ]
+}

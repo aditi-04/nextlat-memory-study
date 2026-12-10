@@ -1,0 +1,2 @@
+Matplotlib is building the font cache; this may take a moment.
+CALIBRATION_SPLIT_OK 1000 6a70dca290b645e4798da69590c3c85e88738dbe66ad30acee0dc8d5253de207

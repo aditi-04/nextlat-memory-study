@@ -1,0 +1,17 @@
+{
+  "train": {
+    "file": "graph_5_5_sample_200000.txt",
+    "sha256": "d13199b00c41d74325931cfecb15e3cf876d5e7d999c3257aaf4962e44827d76",
+    "examples": 200000
+  },
+  "test": {
+    "file": "graph_5_5_test_20000.txt",
+    "sha256": "f52fb14ef1c39aee187fd0ae40e781e7e716045d7b8270cddf9b7760afb74be9",
+    "examples": 20000
+  },
+  "validation": {
+    "file": "validation.txt",
+    "sha256": "50f5f744c1d660bf1cdf9e7f1ac3bab764b3a3092a404de728ffb5d2af4eed40",
+    "examples": 1024
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "evaluation_sha256": "91467e6527092af4345b1351d47ef8f7c12a39dff7bb8dd36e66c8b78ed9317f",
+  "seeds": [
+    1234,
+    1235,
+    1236
+  ],
+  "conditions": [
+    "gpt",
+    "nextlat"
+  ],
+  "pair_count": 100,
+  "suffix_count": 18000,
+  "sampling": {
+    "directions": "left-to-right",
+    "suffixes_per_pair": 30,
+    "sampling_seed": 9182,
+    "temperature": 1,
+    "top_k": null,
+    "top_p": null,
+    "total_token_cap": 100
+  },
+  "bootstrap": {
+    "unit": "equivalent-state route pair",
+    "repetitions": 4000,
+    "seed": 489121,
+    "conditioning": "fixed training seeds",
+    "balance_seed": 7139
+  }
+}

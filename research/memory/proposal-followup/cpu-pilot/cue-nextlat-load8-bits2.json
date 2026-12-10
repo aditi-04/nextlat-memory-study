@@ -1,0 +1,57 @@
+{
+  "task": "cue",
+  "objective": "nextlat",
+  "seed": 1601,
+  "device": "cpu",
+  "steps": 450,
+  "width": 64,
+  "batch": 32,
+  "examples": 512,
+  "load": 8,
+  "bits": 2,
+  "upstream_commit": "3770be6009cea2b3c455a9ce7f2ca88b504bb955",
+  "parameters": 134980,
+  "delays": {
+    "8": {
+      "common": {
+        "accuracy": 0.48828125,
+        "nll": 0.6936875134706497
+      },
+      "rare": {
+        "accuracy": 0.5,
+        "nll": 0.694048136472702
+      }
+    },
+    "16": {
+      "common": {
+        "accuracy": 0.5,
+        "nll": 0.6931159421801567
+      },
+      "rare": {
+        "accuracy": 0.482421875,
+        "nll": 0.6959244012832642
+      }
+    },
+    "32": {
+      "common": {
+        "accuracy": 0.482421875,
+        "nll": 0.6937161162495613
+      },
+      "rare": {
+        "accuracy": 0.5,
+        "nll": 0.692675955593586
+      }
+    },
+    "64": {
+      "common": {
+        "accuracy": 0.529296875,
+        "nll": 0.6932355687022209
+      },
+      "rare": {
+        "accuracy": 0.5078125,
+        "nll": 0.6951162070035934
+      }
+    }
+  },
+  "common_learning_gate_95": false
+}

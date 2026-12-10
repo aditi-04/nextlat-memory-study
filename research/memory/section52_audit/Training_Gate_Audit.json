@@ -1,0 +1,948 @@
+{
+  "definition": "Each individual model must attain >=95% unrestricted native recall on held-out evaluation examples at every delay in its training-delay distribution. Delay 64 is not part of the gate. This is not accuracy on training examples.",
+  "threshold": 0.95,
+  "seeds": [
+    1237,
+    1238,
+    1239
+  ],
+  "updates": 6000,
+  "eval_examples_per_delay": 1024,
+  "individual_gate_counts": {
+    "sparse_full_gpt": 3,
+    "sparse_full_nextlat": 3,
+    "sparse_response_gpt": 3,
+    "sparse_response_nextlat": 3,
+    "dense_full_gpt": 2,
+    "dense_full_nextlat": 2,
+    "dense_response_gpt": 3,
+    "dense_response_nextlat": 3
+  },
+  "paired_gate_counts": {
+    "dense_full": {
+      "passed_seeds": [
+        1239
+      ],
+      "count": 1,
+      "total": 3
+    },
+    "dense_response": {
+      "passed_seeds": [
+        1237,
+        1238,
+        1239
+      ],
+      "count": 3,
+      "total": 3
+    },
+    "sparse_full": {
+      "passed_seeds": [
+        1237,
+        1238,
+        1239
+      ],
+      "count": 3,
+      "total": 3
+    },
+    "sparse_response": {
+      "passed_seeds": [
+        1237,
+        1238,
+        1239
+      ],
+      "count": 3,
+      "total": 3
+    }
+  },
+  "per_model": [
+    {
+      "condition": "sparse_full_gpt",
+      "seed": 1237,
+      "train_delays": [
+        4,
+        8,
+        16
+      ],
+      "held_out_native_recall_at_trained_delays": {
+        "4": 1.0,
+        "8": 1.0,
+        "16": 1.0
+      },
+      "minimum_recall": 1.0,
+      "minimum_delays": [
+        4,
+        8,
+        16
+      ],
+      "passes_individual_gate": true,
+      "below_threshold": {},
+      "stored_probe_gate_matches": true,
+      "source": "/Users/sushanth.c/Documents/Codex/nextlat-memory-study/results/controls_6000/sparse_full_gpt/seed1237/gpt/results.json",
+      "sha256": "4642768b1b67eecf5c88a9679bb31f744f16cf3684fc4a6d70700bafc9b8e6c6"
+    },
+    {
+      "condition": "sparse_full_gpt",
+      "seed": 1238,
+      "train_delays": [
+        4,
+        8,
+        16
+      ],
+      "held_out_native_recall_at_trained_delays": {
+        "4": 1.0,
+        "8": 1.0,
+        "16": 1.0
+      },
+      "minimum_recall": 1.0,
+      "minimum_delays": [
+        4,
+        8,
+        16
+      ],
+      "passes_individual_gate": true,
+      "below_threshold": {},
+      "stored_probe_gate_matches": true,
+      "source": "/Users/sushanth.c/Documents/Codex/nextlat-memory-study/results/controls_6000/sparse_full_gpt/seed1238/gpt/results.json",
+      "sha256": "cea4f939493fb08b74f5a659cb0ac51e7d427cb87050e3fae8f46ed0bc881efa"
+    },
+    {
+      "condition": "sparse_full_gpt",
+      "seed": 1239,
+      "train_delays": [
+        4,
+        8,
+        16
+      ],
+      "held_out_native_recall_at_trained_delays": {
+        "4": 1.0,
+        "8": 1.0,
+        "16": 1.0
+      },
+      "minimum_recall": 1.0,
+      "minimum_delays": [
+        4,
+        8,
+        16
+      ],
+      "passes_individual_gate": true,
+      "below_threshold": {},
+      "stored_probe_gate_matches": true,
+      "source": "/Users/sushanth.c/Documents/Codex/nextlat-memory-study/results/controls_6000/sparse_full_gpt/seed1239/gpt/results.json",
+      "sha256": "feff5b7a3cae0b363b3b31ad440486633ea54366439bd9c8ea2195b3726c388a"
+    },
+    {
+      "condition": "sparse_full_nextlat",
+      "seed": 1237,
+      "train_delays": [
+        4,
+        8,
+        16
+      ],
+      "held_out_native_recall_at_trained_delays": {
+        "4": 1.0,
+        "8": 1.0,
+        "16": 1.0
+      },
+      "minimum_recall": 1.0,
+      "minimum_delays": [
+        4,
+        8,
+        16
+      ],
+      "passes_individual_gate": true,
+      "below_threshold": {},
+      "stored_probe_gate_matches": true,
+      "source": "/Users/sushanth.c/Documents/Codex/nextlat-memory-study/results/controls_6000/sparse_full_nextlat/seed1237/nextlat/results.json",
+      "sha256": "3b4c0c9c70b8ec67a58b293d5e4a912bb3b5a6f12951347d78a86802be1e191d"
+    },
+    {
+      "condition": "sparse_full_nextlat",
+      "seed": 1238,
+      "train_delays": [
+        4,
+        8,
+        16
+      ],
+      "held_out_native_recall_at_trained_delays": {
+        "4": 1.0,
+        "8": 1.0,
+        "16": 1.0
+      },
+      "minimum_recall": 1.0,
+      "minimum_delays": [
+        4,
+        8,
+        16
+      ],
+      "passes_individual_gate": true,
+      "below_threshold": {},
+      "stored_probe_gate_matches": true,
+      "source": "/Users/sushanth.c/Documents/Codex/nextlat-memory-study/results/controls_6000/sparse_full_nextlat/seed1238/nextlat/results.json",
+      "sha256": "a23235baaae7c7185d804472ac0424a9c0efac4c9fb11905ceb9855321651ead"
+    },
+    {
+      "condition": "sparse_full_nextlat",
+      "seed": 1239,
+      "train_delays": [
+        4,
+        8,
+        16
+      ],
+      "held_out_native_recall_at_trained_delays": {
+        "4": 1.0,
+        "8": 1.0,
+        "16": 1.0
+      },
+      "minimum_recall": 1.0,
+      "minimum_delays": [
+        4,
+        8,
+        16
+      ],
+      "passes_individual_gate": true,
+      "below_threshold": {},
+      "stored_probe_gate_matches": true,
+      "source": "/Users/sushanth.c/Documents/Codex/nextlat-memory-study/results/controls_6000/sparse_full_nextlat/seed1239/nextlat/results.json",
+      "sha256": "b742b7318c3ac64c4f16f837e1c2428fd28def73a2d67a4b393f11b2c717e225"
+    },
+    {
+      "condition": "sparse_response_gpt",
+      "seed": 1237,
+      "train_delays": [
+        4,
+        8,
+        16
+      ],
+      "held_out_native_recall_at_trained_delays": {
+        "4": 1.0,
+        "8": 1.0,
+        "16": 1.0
+      },
+      "minimum_recall": 1.0,
+      "minimum_delays": [
+        4,
+        8,
+        16
+      ],
+      "passes_individual_gate": true,
+      "below_threshold": {},
+      "stored_probe_gate_matches": true,
+      "source": "/Users/sushanth.c/Documents/Codex/nextlat-memory-study/results/controls_6000/sparse_response_gpt/seed1237/gpt/results.json",
+      "sha256": "f84374f716bc241484bdabfcc9e398132b837ef87f7ee901dac1dcb03b9adc0c"
+    },
+    {
+      "condition": "sparse_response_gpt",
+      "seed": 1238,
+      "train_delays": [
+        4,
+        8,
+        16
+      ],
+      "held_out_native_recall_at_trained_delays": {
+        "4": 1.0,
+        "8": 1.0,
+        "16": 1.0
+      },
+      "minimum_recall": 1.0,
+      "minimum_delays": [
+        4,
+        8,
+        16
+      ],
+      "passes_individual_gate": true,
+      "below_threshold": {},
+      "stored_probe_gate_matches": true,
+      "source": "/Users/sushanth.c/Documents/Codex/nextlat-memory-study/results/controls_6000/sparse_response_gpt/seed1238/gpt/results.json",
+      "sha256": "00bfa9c584ee62b6b4860b304d3d3f26458fe81c78665ab4c11f6a79fabdf23b"
+    },
+    {
+      "condition": "sparse_response_gpt",
+      "seed": 1239,
+      "train_delays": [
+        4,
+        8,
+        16
+      ],
+      "held_out_native_recall_at_trained_delays": {
+        "4": 1.0,
+        "8": 1.0,
+        "16": 1.0
+      },
+      "minimum_recall": 1.0,
+      "minimum_delays": [
+        4,
+        8,
+        16
+      ],
+      "passes_individual_gate": true,
+      "below_threshold": {},
+      "stored_probe_gate_matches": true,
+      "source": "/Users/sushanth.c/Documents/Codex/nextlat-memory-study/results/controls_6000/sparse_response_gpt/seed1239/gpt/results.json",
+      "sha256": "371479d08fab1c710b88dcc609e69b86f110a2d7e4de76a132a348d7b88716d3"
+    },
+    {
+      "condition": "sparse_response_nextlat",
+      "seed": 1237,
+      "train_delays": [
+        4,
+        8,
+        16
+      ],
+      "held_out_native_recall_at_trained_delays": {
+        "4": 1.0,
+        "8": 1.0,
+        "16": 1.0
+      },
+      "minimum_recall": 1.0,
+      "minimum_delays": [
+        4,
+        8,
+        16
+      ],
+      "passes_individual_gate": true,
+      "below_threshold": {},
+      "stored_probe_gate_matches": true,
+      "source": "/Users/sushanth.c/Documents/Codex/nextlat-memory-study/results/controls_6000/sparse_response_nextlat/seed1237/nextlat/results.json",
+      "sha256": "6522ae48c7ec149b59bbf4ee04b544a68f73fc4c6ac065b22eab1a65a9036186"
+    },
+    {
+      "condition": "sparse_response_nextlat",
+      "seed": 1238,
+      "train_delays": [
+        4,
+        8,
+        16
+      ],
+      "held_out_native_recall_at_trained_delays": {
+        "4": 1.0,
+        "8": 1.0,
+        "16": 1.0
+      },
+      "minimum_recall": 1.0,
+      "minimum_delays": [
+        4,
+        8,
+        16
+      ],
+      "passes_individual_gate": true,
+      "below_threshold": {},
+      "stored_probe_gate_matches": true,
+      "source": "/Users/sushanth.c/Documents/Codex/nextlat-memory-study/results/controls_6000/sparse_response_nextlat/seed1238/nextlat/results.json",
+      "sha256": "7e3ebab56219c9850f56dd29dfa36304fe9e1d19e99d6b4a8f7abf8af17671f9"
+    },
+    {
+      "condition": "sparse_response_nextlat",
+      "seed": 1239,
+      "train_delays": [
+        4,
+        8,
+        16
+      ],
+      "held_out_native_recall_at_trained_delays": {
+        "4": 1.0,
+        "8": 1.0,
+        "16": 1.0
+      },
+      "minimum_recall": 1.0,
+      "minimum_delays": [
+        4,
+        8,
+        16
+      ],
+      "passes_individual_gate": true,
+      "below_threshold": {},
+      "stored_probe_gate_matches": true,
+      "source": "/Users/sushanth.c/Documents/Codex/nextlat-memory-study/results/controls_6000/sparse_response_nextlat/seed1239/nextlat/results.json",
+      "sha256": "c92874e8b46a685cc56b4476708db0f6a45a677f7d0e2fbcd77c9ea1657876f7"
+    },
+    {
+      "condition": "dense_full_gpt",
+      "seed": 1237,
+      "train_delays": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "held_out_native_recall_at_trained_delays": {
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "7": 1.0,
+        "8": 1.0,
+        "9": 1.0,
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0,
+        "13": 1.0,
+        "14": 1.0,
+        "15": 1.0,
+        "16": 1.0
+      },
+      "minimum_recall": 1.0,
+      "minimum_delays": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "passes_individual_gate": true,
+      "below_threshold": {},
+      "stored_probe_gate_matches": true,
+      "source": "/Users/sushanth.c/Documents/Codex/nextlat-memory-study/results/controls_6000/dense_full_gpt/seed1237/gpt/results.json",
+      "sha256": "a201081f7b20ea434f7dd9d3ff1d82fac54b89a30ec9ae52ffd0d4ba110cb431"
+    },
+    {
+      "condition": "dense_full_gpt",
+      "seed": 1238,
+      "train_delays": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "held_out_native_recall_at_trained_delays": {
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "7": 1.0,
+        "8": 1.0,
+        "9": 1.0,
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0,
+        "13": 1.0,
+        "14": 1.0,
+        "15": 1.0,
+        "16": 0.880859375
+      },
+      "minimum_recall": 0.880859375,
+      "minimum_delays": [
+        16
+      ],
+      "passes_individual_gate": false,
+      "below_threshold": {
+        "16": 0.880859375
+      },
+      "stored_probe_gate_matches": true,
+      "source": "/Users/sushanth.c/Documents/Codex/nextlat-memory-study/results/controls_6000/dense_full_gpt/seed1238/gpt/results.json",
+      "sha256": "1e8bf6aff80b6a75d8a572636bdd3c3997e94cfd29eb1aa1265480352b1a7241"
+    },
+    {
+      "condition": "dense_full_gpt",
+      "seed": 1239,
+      "train_delays": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "held_out_native_recall_at_trained_delays": {
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "7": 1.0,
+        "8": 1.0,
+        "9": 1.0,
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0,
+        "13": 1.0,
+        "14": 1.0,
+        "15": 1.0,
+        "16": 1.0
+      },
+      "minimum_recall": 1.0,
+      "minimum_delays": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "passes_individual_gate": true,
+      "below_threshold": {},
+      "stored_probe_gate_matches": true,
+      "source": "/Users/sushanth.c/Documents/Codex/nextlat-memory-study/results/controls_6000/dense_full_gpt/seed1239/gpt/results.json",
+      "sha256": "c6f1475603ffbefc0f5fb4210ee838d31e11fff0dea3a45f493df7da99b9fc63"
+    },
+    {
+      "condition": "dense_full_nextlat",
+      "seed": 1237,
+      "train_delays": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "held_out_native_recall_at_trained_delays": {
+        "4": 0.9140625,
+        "5": 0.98828125,
+        "6": 0.98828125,
+        "7": 0.98046875,
+        "8": 0.98828125,
+        "9": 0.93359375,
+        "10": 0.96484375,
+        "11": 0.97265625,
+        "12": 0.98828125,
+        "13": 0.99609375,
+        "14": 1.0,
+        "15": 1.0,
+        "16": 0.984375
+      },
+      "minimum_recall": 0.9140625,
+      "minimum_delays": [
+        4
+      ],
+      "passes_individual_gate": false,
+      "below_threshold": {
+        "4": 0.9140625,
+        "9": 0.93359375
+      },
+      "stored_probe_gate_matches": true,
+      "source": "/Users/sushanth.c/Documents/Codex/nextlat-memory-study/results/controls_6000/dense_full_nextlat/seed1237/nextlat/results.json",
+      "sha256": "3702deea218d759acbe0ac9f2a4a8f4675df1015b33473b797de0d9c53f0e970"
+    },
+    {
+      "condition": "dense_full_nextlat",
+      "seed": 1238,
+      "train_delays": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "held_out_native_recall_at_trained_delays": {
+        "4": 0.98046875,
+        "5": 0.9921875,
+        "6": 1.0,
+        "7": 1.0,
+        "8": 1.0,
+        "9": 1.0,
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0,
+        "13": 1.0,
+        "14": 1.0,
+        "15": 1.0,
+        "16": 1.0
+      },
+      "minimum_recall": 0.98046875,
+      "minimum_delays": [
+        4
+      ],
+      "passes_individual_gate": true,
+      "below_threshold": {},
+      "stored_probe_gate_matches": true,
+      "source": "/Users/sushanth.c/Documents/Codex/nextlat-memory-study/results/controls_6000/dense_full_nextlat/seed1238/nextlat/results.json",
+      "sha256": "de01d202d731e20425b5f8b87d809191d3d6ae1d86e05a5bf2a44590c773548c"
+    },
+    {
+      "condition": "dense_full_nextlat",
+      "seed": 1239,
+      "train_delays": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "held_out_native_recall_at_trained_delays": {
+        "4": 1.0,
+        "5": 1.0,
+        "6": 0.9814453125,
+        "7": 0.95703125,
+        "8": 0.97265625,
+        "9": 0.99609375,
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0,
+        "13": 1.0,
+        "14": 0.9921875,
+        "15": 1.0,
+        "16": 1.0
+      },
+      "minimum_recall": 0.95703125,
+      "minimum_delays": [
+        7
+      ],
+      "passes_individual_gate": true,
+      "below_threshold": {},
+      "stored_probe_gate_matches": true,
+      "source": "/Users/sushanth.c/Documents/Codex/nextlat-memory-study/results/controls_6000/dense_full_nextlat/seed1239/nextlat/results.json",
+      "sha256": "0b4480b299f493f52afcd5276522d92160dfc55ec55185ca73a4d85e51bcf859"
+    },
+    {
+      "condition": "dense_response_gpt",
+      "seed": 1237,
+      "train_delays": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "held_out_native_recall_at_trained_delays": {
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "7": 1.0,
+        "8": 1.0,
+        "9": 1.0,
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0,
+        "13": 1.0,
+        "14": 1.0,
+        "15": 1.0,
+        "16": 1.0
+      },
+      "minimum_recall": 1.0,
+      "minimum_delays": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "passes_individual_gate": true,
+      "below_threshold": {},
+      "stored_probe_gate_matches": true,
+      "source": "/Users/sushanth.c/Documents/Codex/nextlat-memory-study/results/controls_6000/dense_response_gpt/seed1237/gpt/results.json",
+      "sha256": "f1b84ea10ed4376329bc9a4e7612d7fab5dc8c9f7af03311cb585e05f0ce2d14"
+    },
+    {
+      "condition": "dense_response_gpt",
+      "seed": 1238,
+      "train_delays": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "held_out_native_recall_at_trained_delays": {
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "7": 1.0,
+        "8": 1.0,
+        "9": 1.0,
+        "10": 1.0,
+        "11": 1.0,
+        "12": 0.97265625,
+        "13": 0.9755859375,
+        "14": 1.0,
+        "15": 1.0,
+        "16": 1.0
+      },
+      "minimum_recall": 0.97265625,
+      "minimum_delays": [
+        12
+      ],
+      "passes_individual_gate": true,
+      "below_threshold": {},
+      "stored_probe_gate_matches": true,
+      "source": "/Users/sushanth.c/Documents/Codex/nextlat-memory-study/results/controls_6000/dense_response_gpt/seed1238/gpt/results.json",
+      "sha256": "1b9be02ad4b823e5c31f52566c009e4ca1f457315c68eb3654b6e667f8ff7154"
+    },
+    {
+      "condition": "dense_response_gpt",
+      "seed": 1239,
+      "train_delays": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "held_out_native_recall_at_trained_delays": {
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "7": 1.0,
+        "8": 1.0,
+        "9": 1.0,
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0,
+        "13": 1.0,
+        "14": 1.0,
+        "15": 1.0,
+        "16": 1.0
+      },
+      "minimum_recall": 1.0,
+      "minimum_delays": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "passes_individual_gate": true,
+      "below_threshold": {},
+      "stored_probe_gate_matches": true,
+      "source": "/Users/sushanth.c/Documents/Codex/nextlat-memory-study/results/controls_6000/dense_response_gpt/seed1239/gpt/results.json",
+      "sha256": "f295cf6eaac0c64d0f2230f4800892ba2969c9cf898cf1392176d20c4359b640"
+    },
+    {
+      "condition": "dense_response_nextlat",
+      "seed": 1237,
+      "train_delays": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "held_out_native_recall_at_trained_delays": {
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "7": 1.0,
+        "8": 1.0,
+        "9": 1.0,
+        "10": 0.98828125,
+        "11": 0.9921875,
+        "12": 0.98828125,
+        "13": 0.96875,
+        "14": 1.0,
+        "15": 1.0,
+        "16": 0.97265625
+      },
+      "minimum_recall": 0.96875,
+      "minimum_delays": [
+        13
+      ],
+      "passes_individual_gate": true,
+      "below_threshold": {},
+      "stored_probe_gate_matches": true,
+      "source": "/Users/sushanth.c/Documents/Codex/nextlat-memory-study/results/controls_6000/dense_response_nextlat/seed1237/nextlat/results.json",
+      "sha256": "1df0f23c2ca47f6242b44fd9b6474516817dac7de56eb5ef5a04e6151ce17797"
+    },
+    {
+      "condition": "dense_response_nextlat",
+      "seed": 1238,
+      "train_delays": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "held_out_native_recall_at_trained_delays": {
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "7": 1.0,
+        "8": 1.0,
+        "9": 1.0,
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0,
+        "13": 1.0,
+        "14": 1.0,
+        "15": 1.0,
+        "16": 1.0
+      },
+      "minimum_recall": 1.0,
+      "minimum_delays": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "passes_individual_gate": true,
+      "below_threshold": {},
+      "stored_probe_gate_matches": true,
+      "source": "/Users/sushanth.c/Documents/Codex/nextlat-memory-study/results/controls_6000/dense_response_nextlat/seed1238/nextlat/results.json",
+      "sha256": "f52a1e609ca0f93b838d8e849c882628e7b2b44198d31e5c0a2a634366b2c050"
+    },
+    {
+      "condition": "dense_response_nextlat",
+      "seed": 1239,
+      "train_delays": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "held_out_native_recall_at_trained_delays": {
+        "4": 0.97265625,
+        "5": 0.9873046875,
+        "6": 0.984375,
+        "7": 0.9921875,
+        "8": 0.97265625,
+        "9": 1.0,
+        "10": 1.0,
+        "11": 1.0,
+        "12": 1.0,
+        "13": 1.0,
+        "14": 1.0,
+        "15": 1.0,
+        "16": 1.0
+      },
+      "minimum_recall": 0.97265625,
+      "minimum_delays": [
+        4,
+        8
+      ],
+      "passes_individual_gate": true,
+      "below_threshold": {},
+      "stored_probe_gate_matches": true,
+      "source": "/Users/sushanth.c/Documents/Codex/nextlat-memory-study/results/controls_6000/dense_response_nextlat/seed1239/nextlat/results.json",
+      "sha256": "e96891d3f88909c5d620b49e0876bb7aa789bcb2949c8ad27854fca4a171af90"
+    }
+  ],
+  "checks": {
+    "models": 24,
+    "all_training_delays_present": true,
+    "all_stored_probe_gates_match": true,
+    "all_pdf_individual_counts_match": true,
+    "dense_full_paired_gate_differs_from_individual_counts": true
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "observed_at_utc": "2026-11-16T03:25:37.632026+00:00",
+  "source": "Native Safari: OOD status.json file viewer, saved run log, and refreshed Interactive Sessions dashboard",
+  "saved_status_last_modified_local": "2026-11-15 21:42:10 America/New_York",
+  "completed_at_500_updates": 40,
+  "saved_status": {
+    "completed": 0,
+    "planned": 40,
+    "current_budget": 2000,
+    "completed_at_current_budget": 37,
+    "status": "running",
+    "runs": []
+  },
+  "original_session": {
+    "job_id": 33587,
+    "dashboard_state": "Completed"
+  },
+  "new_session": {
+    "job_id": 33707,
+    "dashboard_state": "Queued",
+    "requested_hours": 1
+  },
+  "interpretation": "Original allocation ended before the study finished. Saved running label is stale, not proof of a live process. No 6000-update stage directory present. Saved checkpoint stages can be resumed; a new allocation alone does not restart the launcher. Last log shows response_nextlat1 seed1244 at step 2000 before completion analysis."
+}

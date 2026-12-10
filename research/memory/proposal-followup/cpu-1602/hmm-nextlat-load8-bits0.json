@@ -1,0 +1,26 @@
+{
+  "task": "hmm",
+  "objective": "nextlat",
+  "seed": 1602,
+  "device": "cpu",
+  "steps": 450,
+  "width": 64,
+  "batch": 32,
+  "examples": 512,
+  "load": 8,
+  "bits": 0,
+  "upstream_commit": "3770be6009cea2b3c455a9ce7f2ca88b504bb955",
+  "parameters": 123584,
+  "sequence_lengths": {
+    "48": {
+      "posterior_rmse": 0.04387380008384588,
+      "posterior_r2": 0.9737737156803259,
+      "native_kl_from_bayes_nats": 0.0010174473417340743
+    },
+    "96": {
+      "posterior_rmse": 0.11446897012806645,
+      "posterior_r2": 0.8250480933379084,
+      "native_kl_from_bayes_nats": 0.008507485429930439
+    }
+  }
+}

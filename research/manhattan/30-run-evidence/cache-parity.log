@@ -1,0 +1,234 @@
+/Users/sushanth.c/Documents/Codex/2026-10-23/referenced-chatgpt-conversation-this-is-an/work/nextlat-venv/lib/python3.12/site-packages/torch/utils/_pytree.py:185: FutureWarning: optree is installed but the version is too old to support PyTorch Dynamo in C++ pytree. C++ pytree support is disabled. Please consider upgrading optree using `python3 -m pip install --upgrade 'optree>=0.13.0'`.
+  warnings.warn(
+_FabricModule(
+  (_forward_module): Transformer(
+    (token_embedding): Embedding(4587, 32)
+    (transformer): ModuleDict(
+      (blocks): ModuleList(
+        (0-1): 2 x Block(
+          (ln_1): LayerNorm()
+          (attn): CausalSelfAttention(
+            (c_attn): Linear(in_features=32, out_features=96, bias=False)
+            (c_proj): Linear(in_features=32, out_features=32, bias=False)
+            (attn_dropout): Identity()
+            (resid_dropout): Identity()
+          )
+          (ln_2): LayerNorm()
+          (mlp): MLP(
+            (up): SwiGLU(
+              (gate_up): Linear(in_features=32, out_features=256, bias=False)
+            )
+            (down): Linear(in_features=128, out_features=32, bias=False)
+            (dropout): Identity()
+          )
+        )
+      )
+      (norm): LayerNorm()
+    )
+    (lm_head): Linear(in_features=32, out_features=4587, bias=False)
+  )
+  (_original_module): Transformer(
+    (token_embedding): Embedding(4587, 32)
+    (transformer): ModuleDict(
+      (blocks): ModuleList(
+        (0-1): 2 x Block(
+          (ln_1): LayerNorm()
+          (attn): CausalSelfAttention(
+            (c_attn): Linear(in_features=32, out_features=96, bias=False)
+            (c_proj): Linear(in_features=32, out_features=32, bias=False)
+            (attn_dropout): Identity()
+            (resid_dropout): Identity()
+          )
+          (ln_2): LayerNorm()
+          (mlp): MLP(
+            (up): SwiGLU(
+              (gate_up): Linear(in_features=32, out_features=256, bias=False)
+            )
+            (down): Linear(in_features=128, out_features=32, bias=False)
+            (dropout): Identity()
+          )
+        )
+      )
+      (norm): LayerNorm()
+    )
+    (lm_head): Linear(in_features=32, out_features=4587, bias=False)
+  )
+)
+Total number of parameters: 179,712
+CACHE_PARITY_OK gpt 1.4901161193847656e-07
+_FabricModule(
+  (_forward_module): NextLatTransformer(
+    (token_embedding): Embedding(4587, 32)
+    (transformer): ModuleDict(
+      (blocks): ModuleList(
+        (0-1): 2 x Block(
+          (ln_1): LayerNorm()
+          (attn): CausalSelfAttention(
+            (c_attn): Linear(in_features=32, out_features=96, bias=False)
+            (c_proj): Linear(in_features=32, out_features=32, bias=False)
+            (attn_dropout): Identity()
+            (resid_dropout): Identity()
+          )
+          (ln_2): LayerNorm()
+          (mlp): MLP(
+            (up): SwiGLU(
+              (gate_up): Linear(in_features=32, out_features=256, bias=False)
+            )
+            (down): Linear(in_features=128, out_features=32, bias=False)
+            (dropout): Identity()
+          )
+        )
+      )
+      (norm): LayerNorm()
+    )
+    (lm_head): Linear(in_features=32, out_features=4587, bias=False)
+    (dynamics_model): NextLatDynamicsModel(
+      (hidden_state_dropout): Identity()
+      (mlp): Sequential(
+        (0): Linear(in_features=64, out_features=128, bias=False)
+        (1): GELU(approximate='none')
+        (2): Linear(in_features=128, out_features=128, bias=False)
+        (3): GELU(approximate='none')
+        (4): Linear(in_features=128, out_features=32, bias=False)
+      )
+      (norm_x): LayerNorm()
+    )
+  )
+  (_original_module): NextLatTransformer(
+    (token_embedding): Embedding(4587, 32)
+    (transformer): ModuleDict(
+      (blocks): ModuleList(
+        (0-1): 2 x Block(
+          (ln_1): LayerNorm()
+          (attn): CausalSelfAttention(
+            (c_attn): Linear(in_features=32, out_features=96, bias=False)
+            (c_proj): Linear(in_features=32, out_features=32, bias=False)
+            (attn_dropout): Identity()
+            (resid_dropout): Identity()
+          )
+          (ln_2): LayerNorm()
+          (mlp): MLP(
+            (up): SwiGLU(
+              (gate_up): Linear(in_features=32, out_features=256, bias=False)
+            )
+            (down): Linear(in_features=128, out_features=32, bias=False)
+            (dropout): Identity()
+          )
+        )
+      )
+      (norm): LayerNorm()
+    )
+    (lm_head): Linear(in_features=32, out_features=4587, bias=False)
+    (dynamics_model): NextLatDynamicsModel(
+      (hidden_state_dropout): Identity()
+      (mlp): Sequential(
+        (0): Linear(in_features=64, out_features=128, bias=False)
+        (1): GELU(approximate='none')
+        (2): Linear(in_features=128, out_features=128, bias=False)
+        (3): GELU(approximate='none')
+        (4): Linear(in_features=128, out_features=32, bias=False)
+      )
+      (norm_x): LayerNorm()
+    )
+  )
+)
+Total number of parameters: 208,448
+CACHE_PARITY_OK nextlat 1.043081283569336e-07
+_FabricModule(
+  (_forward_module): MTPTransformer(
+    (token_embedding): Embedding(4587, 32)
+    (shared_trunk): ModuleDict(
+      (blocks): ModuleList(
+        (0): Block(
+          (ln_1): LayerNorm()
+          (attn): CausalSelfAttention(
+            (c_attn): Linear(in_features=32, out_features=96, bias=False)
+            (c_proj): Linear(in_features=32, out_features=32, bias=False)
+            (attn_dropout): Identity()
+            (resid_dropout): Identity()
+          )
+          (ln_2): LayerNorm()
+          (mlp): MLP(
+            (up): SwiGLU(
+              (gate_up): Linear(in_features=32, out_features=256, bias=False)
+            )
+            (down): Linear(in_features=128, out_features=32, bias=False)
+            (dropout): Identity()
+          )
+        )
+      )
+    )
+    (mtp_heads): ModuleList(
+      (0-2): 3 x ModuleDict(
+        (block): Block(
+          (ln_1): LayerNorm()
+          (attn): CausalSelfAttention(
+            (c_attn): Linear(in_features=32, out_features=96, bias=False)
+            (c_proj): Linear(in_features=32, out_features=32, bias=False)
+            (attn_dropout): Identity()
+            (resid_dropout): Identity()
+          )
+          (ln_2): LayerNorm()
+          (mlp): MLP(
+            (up): SwiGLU(
+              (gate_up): Linear(in_features=32, out_features=256, bias=False)
+            )
+            (down): Linear(in_features=128, out_features=32, bias=False)
+            (dropout): Identity()
+          )
+        )
+        (norm): LayerNorm()
+      )
+    )
+    (lm_head): Linear(in_features=32, out_features=4587, bias=False)
+  )
+  (_original_module): MTPTransformer(
+    (token_embedding): Embedding(4587, 32)
+    (shared_trunk): ModuleDict(
+      (blocks): ModuleList(
+        (0): Block(
+          (ln_1): LayerNorm()
+          (attn): CausalSelfAttention(
+            (c_attn): Linear(in_features=32, out_features=96, bias=False)
+            (c_proj): Linear(in_features=32, out_features=32, bias=False)
+            (attn_dropout): Identity()
+            (resid_dropout): Identity()
+          )
+          (ln_2): LayerNorm()
+          (mlp): MLP(
+            (up): SwiGLU(
+              (gate_up): Linear(in_features=32, out_features=256, bias=False)
+            )
+            (down): Linear(in_features=128, out_features=32, bias=False)
+            (dropout): Identity()
+          )
+        )
+      )
+    )
+    (mtp_heads): ModuleList(
+      (0-2): 3 x ModuleDict(
+        (block): Block(
+          (ln_1): LayerNorm()
+          (attn): CausalSelfAttention(
+            (c_attn): Linear(in_features=32, out_features=96, bias=False)
+            (c_proj): Linear(in_features=32, out_features=32, bias=False)
+            (attn_dropout): Identity()
+            (resid_dropout): Identity()
+          )
+          (ln_2): LayerNorm()
+          (mlp): MLP(
+            (up): SwiGLU(
+              (gate_up): Linear(in_features=32, out_features=256, bias=False)
+            )
+            (down): Linear(in_features=128, out_features=32, bias=False)
+            (dropout): Identity()
+          )
+        )
+        (norm): LayerNorm()
+      )
+    )
+    (lm_head): Linear(in_features=32, out_features=4587, bias=False)
+  )
+)
+Total number of parameters: 212,672
+CACHE_PARITY_OK mtp 1.1920928955078125e-07

@@ -1,0 +1,17 @@
+{
+  "seeds": [1234, 1235, 1236],
+  "conditions": ["gpt", "nextlat"],
+  "steps": 5645,
+  "rank_blocks": 256,
+  "rank_block_length": 256,
+  "rank_singular_value_cutoff": 1e-12,
+  "primary_suffix_threshold": 0.01,
+  "primary_suffix_count": 30,
+  "suffix_thresholds": [0.001, 0.003, 0.01, 0.03, 0.1],
+  "k_values": [1, 5, 10, 20, 30],
+  "suffix_length_upper_bounds": [10, 25, 50, 100],
+  "fixed_token_horizons": [5, 10, 20, 30],
+  "bootstrap_replicates": 4000,
+  "bootstrap_seed": 489121,
+  "balancing_seed": 7139
+}

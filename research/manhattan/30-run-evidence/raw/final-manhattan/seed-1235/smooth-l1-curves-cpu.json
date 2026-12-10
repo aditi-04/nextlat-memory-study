@@ -1,0 +1,130 @@
+{
+  "seed": 1235,
+  "condition": "smooth-l1",
+  "phase": "curves-cpu",
+  "settings": {
+    "algorithm": "nextlat",
+    "seed": 1235,
+    "device": "cuda",
+    "layers": 8,
+    "width": 384,
+    "heads": 8,
+    "horizon": 8,
+    "batch": 32,
+    "microbatch": 4,
+    "max_steps": 5645,
+    "suffix_samples": 0,
+    "lambda_mse": 1.0,
+    "lambda_kl": 0.0,
+    "steps": 5645,
+    "evaluation_sha256": "91467e6527092af4345b1351d47ef8f7c12a39dff7bb8dd36e66c8b78ed9317f",
+    "data": {
+      "revision": "0de5c8e097ad84d25b181ed6465d007a3583d78c",
+      "train_routes": 1000000,
+      "pairs_per_type": 100,
+      "eval_shard": 362,
+      "block_size": 256,
+      "train_shards": [
+        180,
+        37,
+        74,
+        111,
+        148,
+        222,
+        259,
+        296
+      ],
+      "blocks": 180669,
+      "vocab_size": 4587,
+      "eos": 1
+    },
+    "upstream_commit": "3770be6009cea2b3c455a9ce7f2ca88b504bb955"
+  },
+  "evaluation_sha256": "91467e6527092af4345b1351d47ef8f7c12a39dff7bb8dd36e66c8b78ed9317f",
+  "config": {
+    "seeds": [
+      1234,
+      1235,
+      1236
+    ],
+    "conditions": [
+      "gpt",
+      "full",
+      "weight-005",
+      "weight-010",
+      "weight-025",
+      "half-weight",
+      "double-weight",
+      "smooth-l1",
+      "kl",
+      "mtp"
+    ],
+    "route_inputs_sha256": "d105fe7de4876dd8400058927ad5de084043c6eec9dbaecee12ce8b481d004c5",
+    "training_steps": 5645,
+    "calibration_examples": 1000,
+    "calibration_candidate_limit": 100000,
+    "temperature_bounds": [
+      0.05,
+      20.0
+    ],
+    "ece_bins": 15,
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 721,
+    "trajectory_rank_blocks": 256,
+    "trajectory_loss_blocks": 32
+  },
+  "inference": {
+    "device": "cpu",
+    "gpu": null,
+    "torch": "2.6.0+cu124"
+  },
+  "available_steps": [
+    564,
+    2822,
+    5645
+  ],
+  "recorded_steps": [
+    564,
+    2822,
+    5645
+  ],
+  "rank_blocks_sha256": "d0d933b0e9a9de9b70700c5eadd8e169592de4d45489e16b0b2e4c0135b90452",
+  "milestones": [
+    {
+      "step": 564,
+      "effective_rank": 79.43671415596012,
+      "illegal_pct": 34.17797623586375,
+      "three_turn_accuracy": 0.609375,
+      "heldout_losses": {
+        "loss": 1.7344899773597717,
+        "next_token_loss": 1.6939064115285873,
+        "mse_loss": 0.04058357235044241,
+        "kl_loss": 0.18212056159973145
+      }
+    },
+    {
+      "step": 2822,
+      "effective_rank": 113.50736375305225,
+      "illegal_pct": 18.729646183594014,
+      "three_turn_accuracy": 0.7903645833333334,
+      "heldout_losses": {
+        "loss": 1.4487375319004059,
+        "next_token_loss": 1.3727953135967255,
+        "mse_loss": 0.07594222016632557,
+        "kl_loss": 0.346349511295557
+      }
+    },
+    {
+      "step": 5645,
+      "effective_rank": 125.19611448798828,
+      "illegal_pct": 11.194933930991283,
+      "three_turn_accuracy": 0.8489583333333334,
+      "heldout_losses": {
+        "loss": 1.319254532456398,
+        "next_token_loss": 1.239855706691742,
+        "mse_loss": 0.07939883787184954,
+        "kl_loss": 0.43678804114460945
+      }
+    }
+  ]
+}

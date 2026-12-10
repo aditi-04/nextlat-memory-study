@@ -1,0 +1,52 @@
+{
+  "pdf": "/Users/sushanth.c/Downloads/Midterm_Report_SDL.pdf",
+  "pdf_sha256": "43609ee2d22801e4e8c96b2424aacee2510997c66a8185ee3d13bae7e977fb94",
+  "source_aggregate_sha256": "a6f89d3cd5177e38e581efbed3ed2e1cc3a62da0d15420e83856b09cc8d63bd4",
+  "rows_checked": 8,
+  "raw_models_checked": 24,
+  "native_and_gates_match": true,
+  "ols_comparison": [
+    {
+      "condition": "Dense / full / NTP",
+      "pdf_affine_ols": "52.5 +/- 0.7",
+      "verified_affine_ols": "50.9 +/- 0.9"
+    },
+    {
+      "condition": "Dense / full / NextLat",
+      "pdf_affine_ols": "52.1 +/- 5.5",
+      "verified_affine_ols": "53.6 +/- 7.9"
+    },
+    {
+      "condition": "Dense / response / NTP",
+      "pdf_affine_ols": "58.3 +/- 9.6",
+      "verified_affine_ols": "56.3 +/- 4.0"
+    },
+    {
+      "condition": "Dense / response / NextLat",
+      "pdf_affine_ols": "84.7 +/- 12.6",
+      "verified_affine_ols": "83.4 +/- 11.3"
+    },
+    {
+      "condition": "Sparse / full / NTP",
+      "pdf_affine_ols": "48.2 +/- 4.3",
+      "verified_affine_ols": "51.0 +/- 2.7"
+    },
+    {
+      "condition": "Sparse / full / NextLat",
+      "pdf_affine_ols": "50.2 +/- 2.7",
+      "verified_affine_ols": "50.2 +/- 2.1"
+    },
+    {
+      "condition": "Sparse / response / NTP",
+      "pdf_affine_ols": "57.9 +/- 1.8",
+      "verified_affine_ols": "58.5 +/- 2.3"
+    },
+    {
+      "condition": "Sparse / response / NextLat",
+      "pdf_affine_ols": "78.3 +/- 19.2",
+      "verified_affine_ols": "80.6 +/- 16.2"
+    }
+  ],
+  "other_table_error": "sparse_response_gpt official CE: PDF 63.6 +/- 1.7; archive 63.7 +/- 1.8",
+  "source_document_edited": false
+}

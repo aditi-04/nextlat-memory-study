@@ -1,0 +1,429 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[
+  11pt,
+  letterpaper,
+]{article}
+\usepackage{xcolor}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{5}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em}
+\clubpenalty=10000
+\widowpenalty=10000 % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{float}
+\floatplacement{figure}{H}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small NextLat Memory Study}
+\fancyhead[R]{\small Aditi \& Sushanth}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.2pt}
+\setlength{\headheight}{14pt}
+\setlength{\emergencystretch}{3em}
+\clubpenalty=10000
+\widowpenalty=10000
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{4pt}
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\small}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={When Does Next-Latent Compression Help?},
+  pdfauthor={Aditi; Sushanth},
+  colorlinks=true,
+  linkcolor={black},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\title{When Does Next-Latent Compression Help?}
+\usepackage{etoolbox}
+\makeatletter
+\providecommand{\subtitle}[1]{% add subtitle to \maketitle
+  \apptocmd{\@title}{\par {\large #1 \par}}{}{}
+}
+\makeatother
+\subtitle{Does Next-Latent Prediction Preserve Task-Relevant Memory?}
+\author{Aditi \and Sushanth}
+\date{CSCI-GA.3033 The Science of Deep Learning - Fall 2026\\
+Midterm Check-in - Updated November 16, 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+Next-Latent Prediction (NextLat) adds an auxiliary latent-state prediction objective to next-token training. We study how this changes delayed retrieval of task-relevant information in a four-cue synthetic task. In the original three-seed CPU study, dense-delay, response-supervised NextLat performs better than next-token prediction (NTP) at delay 64 on native recall and three frozen-state probes, although it is not better at every delay. A partial GPU follow-up with four matched seed pairs gives a more mixed result: NTP has higher average native recall, while NextLat has slightly higher average before-query logistic cue decoding with greater variation across seeds. Learning-gate failures and the incomplete GPU study limit what we can conclude. These experiments measure accessible memory; they do not establish compression-induced forgetting or a reliable general advantage for either objective.
+\end{abstract}
+
+\section{Motivation and research question}\label{motivation-and-research-question}
+
+Shai et al.~study whether transformer residual states linearly represent belief states of partially observed data-generating processes {[}1{]}. NextLat proposes an auxiliary objective that predicts future latent states, encouraging predictive representations with coherent dynamics {[}2{]}.
+
+The present experiment combines these perspectives around a narrower question:
+
+\begin{quote}
+Does NextLat change how well useful information from earlier in a sequence remains available for retrieval after distractors, compared with NTP?
+\end{quote}
+
+The objective itself is not new; it comes from NextLat. The experimental contribution is a delayed-retrieval evaluation with controlled memory stress and representation probes. The cue task does not directly test Bayesian belief-state geometry, and the current results do not establish that compression causes forgetting.
+
+\section{Task and models}\label{task-and-models}
+
+Each example contains four binary cues, a nuisance tag, distractor tokens, a query index, and the answer:
+
+\begin{verbatim}
+BOS CUE_1 CUE_2 CUE_3 CUE_4 TAG NOISE... QUERY_INDEX ANSWER EOS
+\end{verbatim}
+
+The query arrives after the distractors. Training delays are sparse (\texttt{4,\ 8,\ 16}) or dense (every integer from \texttt{4} through \texttt{16}). Native recall is evaluated at every integer delay from \texttt{4} through \texttt{16}, plus \texttt{24,\ 32,\ 48,\ 64}. The CPU probe figure reports delays \texttt{4,\ 8,\ 12,\ 16,\ 24,\ 32,\ 48,\ 64}.
+
+The memory controls cross four factors:
+
+\begin{longtable}[]{@{}ll@{}}
+\toprule\noalign{}
+Factor & Conditions \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Model objective & NTP, NextLat \\
+Delay schedule & Sparse, dense \\
+Token supervision & Full, response-only \\
+Training seeds & 1237, 1238, 1239 \\
+\end{longtable}
+
+This gives 24 model runs. Each run was first trained to 2,000 updates and then continued to 6,000 total updates, with batch size 32: 192,000 sequence presentations per model. The small model has 2 transformer layers, 4 attention heads, and width 128.
+
+\section{Training objectives}\label{training-objectives}
+
+\subsection{NTP and NextLat}\label{ntp-and-nextlat}
+
+Let \(x_t\) be the token at position \(t\), and \(h_t\) the transformer state after processing the prefix through \(x_t\). Standard next-token prediction minimizes cross-entropy over supervised positions \(\mathcal{M}\):
+
+\[
+\mathcal{L}_{\mathrm{NTP}}
+=
+-\frac{1}{|\mathcal{M}|}
+\sum_{(t,i)\in\mathcal{M}}
+\log p_\theta(x_{t+1}^{(i)} \mid x_{\leq t}^{(i)}).
+\]
+
+NextLat additionally predicts future latent states. Given the next observed token, its dynamics model predicts:
+
+\[
+\hat h_{t+1}=g_\phi(\hat h_t, e(x_{t+1})),
+\qquad \hat h_t=h_t.
+\]
+
+The state-matching term is named MSE in the configuration, but this implementation uses Smooth L1 against a detached teacher state:
+
+\[
+\mathcal{L}_{\mathrm{MSE}}
+=
+\operatorname{SmoothL1}\!\left(\hat h_{t+1},
+\operatorname{stopgrad}(h_{t+1})\right).
+\]
+
+The KL term matches the next-token distributions produced by the actual and predicted states:
+
+\[
+q_{t+1}=\operatorname{softmax}(W_{\mathrm{LM}}h_{t+1}),
+\qquad
+p_{t+1}=\operatorname{softmax}(W_{\mathrm{LM}}\hat h_{t+1}),
+\]
+
+\[
+\mathcal{L}_{\mathrm{KL}}=D_{\mathrm{KL}}(q_{t+1}\|p_{t+1}).
+\]
+
+An optional auxiliary CE term instead predicts the ground-truth next-next token from the predicted state. The total objective is:\par\nopagebreak[4]
+
+\[
+\mathcal{L}
+=
+\mathcal{L}_{\mathrm{NTP}}
++\lambda_{\mathrm{MSE}}\mathcal{L}_{\mathrm{MSE}}
++\lambda_{\mathrm{KL}}\mathcal{L}_{\mathrm{KL}}
++\lambda_{\mathrm{CE}}\mathcal{L}_{\mathrm{CE}}.
+\]
+
+For these memory controls, one shared \texttt{lambda\_aux} sets both \(\lambda_{\mathrm{MSE}}\) and \(\lambda_{\mathrm{KL}}\) to 1 for NextLat; \(\lambda_{\mathrm{CE}}=0\). NTP has no NextLat auxiliary loss. The prediction horizon is three steps.
+
+In the response-only condition, NTP/KL token losses are restricted to ANSWER/EOS, while latent Smooth L1 remains active on context transitions. Thus response-only does not mean all context training is removed.
+
+\section{Frozen-state probes}\label{frozen-state-probes}
+
+At each tested delay, the probe reads the model state immediately before the query index arrives. The four cue bits are the primary labels. Probes are fitted on separate families at delays 4, 8, and 16 (1,024 examples per delay), then evaluated on held-out probe families.
+
+For OLS and Ridge, features are standardized using probe-training statistics. With standardized state \(\tilde h_i\), target vector \(y_i\), weights \(B\), and intercept \(b\):
+
+\[
+\hat y_i=B^\top\tilde h_i+b,
+\qquad
+(\hat B,\hat b)_{\mathrm{OLS}}
+=\arg\min_{B,b}\sum_i\|y_i-B^\top\tilde h_i-b\|_2^2.
+\]
+
+Ridge adds an L2 penalty with \(\alpha=1\):
+
+\[
+(\hat B,\hat b)_{\mathrm{Ridge}}
+=\arg\min_{B,b}
+\left[
+\sum_i\|y_i-B^\top\tilde h_i-b\|_2^2
++\alpha\|B\|_F^2
+\right].
+\]
+
+The CE probe uses four bias-free two-class linear heads on raw final-normalized states. For cue \(j\), its logits are \(z_{ij}=W_jh_i\); softmax and cross-entropy train the probe to classify the cue bit. This is an adaptation of the released NextLat linear heads. It is separate from the optional \(\mathcal{L}_{\mathrm{CE}}\) training loss above. The backbone is frozen for all probes.
+
+OLS and Ridge are reported at the embedding, both residual blocks, their concatenation, and final normalization. CE is reported on the final-normalized state.
+
+\clearpage
+
+\section{Results}\label{results}
+
+\subsection{Primary CPU comparison at delay 64}\label{primary-cpu-comparison-at-delay-64}
+
+Dense training and response supervision are the primary condition. Values are mean +/- sample standard deviation over three training seeds; cue-probe chance is 50\%.
+
+\begin{longtable}[]{@{}lll@{}}
+\toprule\noalign{}
+Metric & NTP & NextLat \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Native unrestricted answer recall & 60.3 +/- 12.8\% & 79.9 +/- 4.5\% \\
+Affine OLS cue probe & 56.3 +/- 4.0\% & 83.4 +/- 11.3\% \\
+Ridge cue probe & 55.5 +/- 6.0\% & 86.4 +/- 11.0\% \\
+Official linear CE cue probe & 57.0 +/- 6.0\% & 82.7 +/- 7.1\% \\
+\end{longtable}
+
+Cue-probe results across delays and hidden-state sites
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio]{images/probe_results.png}}
+\caption{CPU cue-probe results for dense training and response supervision, averaged over three seeds. Blue is NTP and orange is NextLat. These scores come from frozen-state readouts, not native answer generation. The shaded bands and error bars show sample SD across training seeds. Cue-bit chance is 50\%; nuisance-tag chance is 25\%.}
+\end{figure}
+
+\textbf{Panel A - What happens when the model has to retain the cues for longer?}\par\nopagebreak[4]
+
+The grey area marks the delays used during training, from 4 to 16 distractor tokens. As the gap grows beyond that range, the cues become harder to recover from the inspected state, especially for NTP. At delay 64, the affine probe scores 56.3\% for NTP and 83.4\% for NextLat. In this CPU setting, the earlier cue values remain easier to read from NextLat's pre-query state. The spread across seeds is still important, so this plot does not establish that NextLat will always retain information better.
+
+\textbf{Panel B - Where inside the model are the cues easiest to read?}\par\nopagebreak[4]
+
+Here we fit the same kind of decoder at several points in the model, always at the position just before the query. The last-token embedding alone is near chance for both models. The main separation appears after the second Transformer block, where NextLat's cue information becomes much easier to decode. This tells us where the information is accessible in this experiment, rather than proving which layer causes successful memory. The ``both blocks'' readout combines two vectors, so it also has twice as many input features as a single-block readout.
+
+\textbf{Panel C - Does the result depend on using one particular probe?}\par\nopagebreak[4]
+
+We repeat the readout with affine OLS, ridge regression and the released linear CE heads. All three favor NextLat in this CPU condition, so the pattern is not limited to one fitting method. That makes the result more convincing within this experiment. However, these are all linear readouts fitted to the same three trained seeds; agreement between them is not three independent replications or proof that they recover every kind of information the model contains.
+
+\textbf{Panel D - Does the state preserve useful cues and irrelevant details equally?}\par\nopagebreak[4]
+
+The cue bits determine the answer, while the nuisance tag does not. At the trained delay 16, the NextLat probe recovers the cue bits perfectly on average, but identifies the four-way tag at 25.8\%, close to its 25\% chance level. The NTP tag probe is much higher, at 68.1\%, with substantial variation between seeds. This is consistent with more selective access to relevant information in NextLat's inspected state. It does not prove that the tag has been erased from the whole model.
+
+\clearpage
+
+\subsection{All CPU training conditions at delay 64}\label{all-cpu-training-conditions-at-delay-64}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Condition
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Native recall
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Affine OLS
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+CE probe
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Individual learning gate
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Dense / full / NTP & 18.2 +/- 19.7\% & 50.9 +/- 0.9\% & 51.3 +/- 0.1\% & 2/3 \\
+Dense / full / NextLat & 40.6 +/- 14.2\% & 53.6 +/- 7.9\% & 59.1 +/- 5.5\% & 2/3 \\
+Dense / response / NTP & 60.3 +/- 12.8\% & 56.3 +/- 4.0\% & 57.0 +/- 6.0\% & 3/3 \\
+Dense / response / NextLat & 79.9 +/- 4.5\% & 83.4 +/- 11.3\% & 82.7 +/- 7.1\% & 3/3 \\
+Sparse / full / NTP & 22.3 +/- 20.9\% & 51.0 +/- 2.7\% & 52.3 +/- 1.0\% & 3/3 \\
+Sparse / full / NextLat & 9.2 +/- 8.1\% & 50.2 +/- 2.1\% & 61.6 +/- 4.8\% & 3/3 \\
+Sparse / response / NTP & 61.6 +/- 9.4\% & 58.5 +/- 2.3\% & 63.7 +/- 1.8\% & 3/3 \\
+Sparse / response / NextLat & 77.7 +/- 8.9\% & 80.6 +/- 16.2\% & 82.4 +/- 12.6\% & 3/3 \\
+\end{longtable}
+
+All entries in this table are percentages, mean +/- sample SD across the three CPU seeds. The individual learning gate counts models reaching at least 95\% held-out native recall at every trained delay: all integers 4-16 for dense training, or 4, 8 and 16 for sparse training. Delay 64 is outside this gate, so passing it does not imply high accuracy at the longest delay.
+
+The two dense/full rows each pass in 2/3 individual models, but they fail on different seeds. NTP seed 1238 fails at delay 16; NextLat seed 1237 fails at delays 4 and 9. Only seed 1239 passes for both models, giving \textbf{1/3 matched-pair passes}. Every other schedule/supervision comparison passes for all 3/3 matched pairs. We retain all seeds in the reported averages, including those that fail the gate.
+
+\clearpage
+
+\subsection{Long-delay retrieval across additional training seeds}\label{long-delay-retrieval-additional-seeds}
+
+We repeat the delayed-retrieval experiment with additional training seeds to check whether the earlier pattern holds. The dataset is generated by our four-cue synthetic task; it is separate from the published Pathstar task used for implementation validation. Each sequence contains four RED/BLUE cue values, one irrelevant four-way tag, randomly sampled distractor tokens from an eight-token noise vocabulary, a query selecting one cue position, and the corresponding answer followed by EOS. For example, after RED, BLUE, RED, BLUE and a run of distractors, QUERY\_3 requires ANSWER\_RED. The query is revealed only after the distractors, so any of the four cues may be needed.
+
+Training sequences are generated during training with delays sampled uniformly from every integer 4-16. The queried cue is balanced between RED and BLUE, and each distractor family appears with all four tag values. Entire families, identified by their distractor sequence, are assigned to separate training, probe-fitting, validation and test splits. This prevents the same distractor sequence from crossing those splits. Evaluation uses 1,024 examples at each delay 4-16, 24, 32, 48 and 64, testing both familiar and longer gaps. NTP and NextLat receive matched training data within each seed.
+
+The planned study crosses five seeds (1240-1244), NTP and NextLat auxiliary weights 0.1, 1 and 10, and full versus response supervision: 40 models, evaluated at 500, 2,000 and 6,000 updates. Each model keeps the same two-layer, width-128 backbone and batch size 32. At 6,000 updates, this is 192,000 sequence presentations per model, not necessarily distinct examples. The table and figure below use response supervision, which targets ANSWER/EOS for token losses while retaining context-state training for NextLat. Computation uses an NVIDIA A100 with float32 arithmetic and TF32 disabled.
+
+The results below cover \textbf{four completed matched seed pairs, 1240-1243}, for the primary response-supervised comparison at 6,000 updates. That is eight verified model records, not the complete five-seed study. Pairs were included by completion in this condition before their scores were inspected, and every retrieved pair has a matching training-data digest. The original noise-family partitions are unchanged, so new training seeds do not make this a fresh held-out confirmation.
+
+The GPU cue metric uses our existing standardized \textbf{logistic-regression probe}. It is a linear readout, but it is not the OLS, ridge or official CE fit reported in the CPU table. Values are mean +/- sample SD across four training seeds.
+
+\begin{longtable}[]{@{}lll@{}}
+\toprule\noalign{}
+Metric at delay 64 & NTP & NextLat (lambda = 1) \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Native unrestricted answer recall & 69.2 +/- 13.7\% & 64.6 +/- 2.4\% \\
+Before-query logistic cue probe & 62.6 +/- 2.5\% & 67.4 +/- 12.2\% \\
+Non-answer output rate & 1.1 +/- 2.2\% & 0.0 +/- 0.0\% \\
+Individual learning gate & 3/4 & 3/4 \\
+\end{longtable}
+
+NTP seed 1243 and NextLat seed 1241 fail the short-delay learning gate. Only seeds 1240 and 1242 pass for both methods, giving \textbf{2/4 matched-pair passes}. All four pairs remain in the averages.
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio]{images/gpu_delay_results.png}}
+\caption{NTP and NextLat (lambda = 1) performance across retention delays after 6,000 training updates with response supervision. The left panel shows native answer accuracy; the right shows how accurately a logistic probe recovers the four cues from the pre-query hidden state. Lines show means across four completed, matched seeds; sample SDs are reported in the table. Models trained on delays 4-16. The dotted line marks 50\% chance accuracy for binary cue decoding.}
+\end{figure}
+
+\textbf{Left panel - Can the model still answer correctly as the delay grows?}\par\nopagebreak[4]
+
+Both models answer well over the short training delays, then become less reliable at longer gaps. The curves do not show the large NextLat advantage seen in the original CPU experiment. At delay 64, NTP averages 69.2\% native recall and NextLat 64.6\%. NTP's higher score is strongly influenced by one high-performing seed, so the average alone should not be read as a reliable win for NTP. Variation between seeds and incomplete learning gates matter here.
+
+\textbf{Right panel - Are the cue bits still readable before the question arrives?}\par\nopagebreak[4]
+
+The logistic probe reads one state before the query and tries to recover all four cue bits. At delay 64, it averages 62.6\% for NTP and 67.4\% for NextLat, but NextLat varies substantially across seeds. Easier cue decoding therefore does not automatically translate into better native answers. Together, the two panels suggest that we need to examine both representation access and the model's own answering process before explaining the difference between objectives.
+
+\section{Interpretation and limitations}\label{interpretation-and-limitations}
+
+The original CPU primary condition suggests that NextLat can improve long-delay answer recall and linear accessibility of cue information in this task. Even there, the result is not universal: NTP has higher native recall at delays 24, 32, and 48. Probe accuracy measures what a specified readout can decode, not all information present in a state; low linear accuracy does not prove that information was erased.
+
+The partial GPU follow-up is more mixed and does not reproduce the large CPU advantage. Training seeds and numerical execution changed, and the reported cue readout differs between the CPU and GPU analyses. We cannot attribute the discrepancy to GPU hardware, compression or either auxiliary loss alone. The complete GPU sweep and matched probe analyses are needed before making a stronger claim.
+
+The future-query audit passed for 24 models and 768 perturbations: changing the query did not change the state before the query. This checks for future-query leakage; it does not establish that either auxiliary loss caused better memory.
+
+Other limitations:
+
+\begin{itemize}
+\tightlist
+\item
+  The CPU study uses three seeds; the GPU table uses four completed matched pairs and does not yet summarize all five planned seeds or every auxiliary weight.
+\item
+  All models were extended from 2,000 to 6,000 updates after validation learning failures, with early test results already visible.
+\item
+  Only 1/3 dense/full CPU pairs and 2/4 reported GPU response-supervised pairs pass the learning gate for both models.
+\item
+  The current objective ties \(\lambda_{\mathrm{MSE}}\) and \(\lambda_{\mathrm{KL}}\), so their individual effects are unknown.
+\item
+  Full causal attention remains available, and no hard memory-capacity bottleneck is imposed.
+\end{itemize}
+
+The current result therefore supports a narrow exploratory claim about memory performance in one synthetic task. It does not show that NextLat's compact-world-model objective causes compression-induced forgetting or that the advantage generalizes to planning or language tasks.
+
+\section{Next experiments}\label{next-experiments}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Complete the follow-up and test reproducibility.} Finish the fixed GPU study, report every planned condition and learning gate, and apply the same probes across checkpoints. Then lock a genuinely fresh evaluation set before making a confirmatory generalization claim.
+\item
+  \textbf{Separate the auxiliary losses.} Compare NTP, MSE-only, KL-only, and MSE+KL with independent \(\lambda_{\mathrm{MSE}}\) and \(\lambda_{\mathrm{KL}}\). Keep training masks and budgets matched.
+\item
+  \textbf{Vary memory load.} Test longer delays and more cues while tracking in-distribution learning gates.
+\item
+  \textbf{Impose a real bottleneck.} Restrict access to the original cue tokens and vary the capacity of a summary state; changing predictor-MLP width alone is not a memory bottleneck.
+\item
+  \textbf{Test belief-state geometry directly.} Add partial or noisy observations with a known Bayesian posterior, then probe posterior recovery across layers.
+\item
+  \textbf{Extend across different tasks.} Apply the same memory-stress and probing design to partially observable planning and controlled long-context language retrieval.
+\end{enumerate}
+
+\section*{References}\label{references}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  A. S. Shai et al.~\emph{Transformers Represent Belief State Geometry in their Residual Stream.} \href{https://arxiv.org/abs/2405.15943}{arXiv:2405.15943}.
+\item
+  J. Teoh et al.~\emph{Next-Latent Prediction Transformers Learn Compact World Models.} \href{https://arxiv.org/abs/2511.05963}{arXiv:2511.05963}.
+\end{enumerate}
+
+\end{document}

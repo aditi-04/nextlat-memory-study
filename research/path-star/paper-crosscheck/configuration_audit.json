@@ -1,0 +1,28 @@
+{
+  "gpt": {
+    "steps": 20000,
+    "batch_size": 512,
+    "learning_rate": 0.0005,
+    "weight_decay": 0.1,
+    "grad_clip": 100,
+    "layers": 12,
+    "heads": 6,
+    "width": 384,
+    "max_nodes": 100
+  },
+  "nextlat": {
+    "steps": 20000,
+    "batch_size": 512,
+    "learning_rate": 0.0005,
+    "weight_decay": 0.1,
+    "grad_clip": 100,
+    "layers": 12,
+    "heads": 6,
+    "width": 384,
+    "max_nodes": 100,
+    "horizon": 3,
+    "lambda_mse": 1.0,
+    "lambda_kl": 1.0,
+    "proj_factor": 0.5
+  }
+}

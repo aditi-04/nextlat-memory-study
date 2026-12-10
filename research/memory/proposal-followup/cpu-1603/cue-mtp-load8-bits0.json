@@ -1,0 +1,57 @@
+{
+  "task": "cue",
+  "objective": "mtp",
+  "seed": 1603,
+  "device": "cpu",
+  "steps": 450,
+  "width": 64,
+  "batch": 32,
+  "examples": 512,
+  "load": 8,
+  "bits": 0,
+  "upstream_commit": "3770be6009cea2b3c455a9ce7f2ca88b504bb955",
+  "parameters": 106050,
+  "delays": {
+    "8": {
+      "common": {
+        "accuracy": 0.986328125,
+        "nll": 0.09580184887090581
+      },
+      "rare": {
+        "accuracy": 0.9296875,
+        "nll": 0.2199537642300129
+      }
+    },
+    "16": {
+      "common": {
+        "accuracy": 1.0,
+        "nll": 3.9229548292496474e-05
+      },
+      "rare": {
+        "accuracy": 0.771484375,
+        "nll": 0.984574168920517
+      }
+    },
+    "32": {
+      "common": {
+        "accuracy": 0.509765625,
+        "nll": 4.4103274047374725
+      },
+      "rare": {
+        "accuracy": 0.49609375,
+        "nll": 2.8364645540714264
+      }
+    },
+    "64": {
+      "common": {
+        "accuracy": 0.529296875,
+        "nll": 2.377778500318527
+      },
+      "rare": {
+        "accuracy": 0.482421875,
+        "nll": 2.207355812191963
+      }
+    }
+  },
+  "common_learning_gate_95": true
+}

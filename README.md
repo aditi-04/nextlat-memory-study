@@ -1,10 +1,26 @@
 # NextLat Memory Study
 
+This repository contains the Path-Star baseline, delayed-memory experiments,
+Aditi's grid generalization study, and our Manhattan taxi-route experiments.
+
+- [Project reports and PDFs](research/README.md#reports)
+- [Manhattan results and figures](research/manhattan/30-run-evidence/RESULTS.md)
+- [Verified Manhattan report draft](research/manhattan/diagnostics/Manhattan_Verified_Results_Draft.pdf)
+- [Aditi's grid generalization report](GENERALIZATION_EXPERIMENT_REPORT.pdf)
+
+The Manhattan archive covers all 30 training runs across ten configurations
+and three matched seeds. Full NextLat lowered effective rank from 205.28 to
+123.88 and three-turn discrimination accuracy from 86.81% to 84.85%.
+The 0.05× condition lowered rank to 198.95 with little observed change on
+the five CPU route cohorts. The layerwise rank and adjusted repeated-destination
+estimates are pending retrieval from NYU.
+
 ## Code organization
 
 - [`baseline/`](baseline/) — pinned NTP/NextLat baseline runner and baseline notes.
 - [`memory/`](memory/) — delayed-memory task, controls, probes, and runners.
 - [`generalization/`](generalization/) — held-out grid start/goal generalization.
+- [`manhattan/`](manhattan/) — taxi-route training, compression, legality, and generalization evaluations.
 - [`notebooks/`](notebooks/) — baseline, memory, and generalization walkthroughs.
 - [`upstream/`](upstream/) — pinned official NextLat implementation.
 
@@ -27,7 +43,7 @@ Our memory study has 24 models across two objectives, two training-delay
 schedules, two supervision settings, and three seeds. Each model receives
 192,000 sequence presentations: 6,000 updates with batch size 32.
 
-## Results
+## Path-Star and delayed-memory results
 
 On Path-Star, sampled full-path accuracy was **18.625% for NTP** and
 **98.630% for NextLat** in one matched seed.

@@ -1,0 +1,14 @@
+{
+  "cluster": "NYU Burst",
+  "partition": "c12m85-a100-1",
+  "dataset": "JaydenTeoh/manhattan",
+  "training_routes": 1000000,
+  "evaluation_sha256": "91467e6527092af4345b1351d47ef8f7c12a39dff7bb8dd36e66c8b78ed9317f",
+  "staged_archive_sha256": "7608efda2ea036d0f6a3c1eb46cc86b2a12c88723b4c4d2774bce7cf499dcd38",
+  "original_training_job": 44094,
+  "jobs": [
+    {"id": 44305, "seed": 1234, "mode": "checkpoint diagnostics"},
+    {"id": 44306, "seed": 1235, "mode": "paired training and checkpoint diagnostics"},
+    {"id": 44307, "seed": 1236, "mode": "paired training and checkpoint diagnostics"}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "task": "hmm",
+  "objective": "gpt",
+  "seed": 1603,
+  "device": "cpu",
+  "steps": 450,
+  "width": 64,
+  "batch": 32,
+  "examples": 512,
+  "load": 8,
+  "bits": 0,
+  "upstream_commit": "3770be6009cea2b3c455a9ce7f2ca88b504bb955",
+  "parameters": 82496,
+  "sequence_lengths": {
+    "48": {
+      "posterior_rmse": 0.030114330699067986,
+      "posterior_r2": 0.987644148170213,
+      "native_kl_from_bayes_nats": 0.000551787232021993
+    },
+    "96": {
+      "posterior_rmse": 0.10861867113901257,
+      "posterior_r2": 0.8424740529241147,
+      "native_kl_from_bayes_nats": 0.006840006920701143
+    }
+  }
+}

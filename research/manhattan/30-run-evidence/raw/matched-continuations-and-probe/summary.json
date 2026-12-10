@@ -1,0 +1,213 @@
+{
+  "original_evaluation_sha256": "91467e6527092af4345b1351d47ef8f7c12a39dff7bb8dd36e66c8b78ed9317f",
+  "inputs_sha256": "8cd7385e7889676593d3e76f4a83ffd530c51b387d972661531f4981642d6bd1",
+  "pairs": 384,
+  "shared_turns": [
+    1,
+    2,
+    3
+  ],
+  "probe_classes": 128,
+  "probe_train_examples": 3072,
+  "probe_test_examples": 1024,
+  "probe_chance_top1": 0.0078125,
+  "probe_test_origins": 575,
+  "comparisons": {
+    "seed_order": [
+      1234,
+      1235,
+      1236
+    ],
+    "continuation_gap_nextlat_minus_ntp_by_seed": [
+      [
+        0.0013020833333333333,
+        -0.016927083333333332,
+        -0.01171875
+      ],
+      [
+        -0.0026041666666666665,
+        -0.006510416666666667,
+        -0.01953125
+      ],
+      [
+        0.0026041666666666665,
+        0.00390625,
+        -0.02734375
+      ]
+    ],
+    "continuation_gap_change_from_one_to_three_shared_turns": -0.019965277777777776,
+    "paired_route_bootstrap_95_percent_ci_fixed_seeds": [
+      -0.03906249999999999,
+      -0.0017361111111111095
+    ],
+    "probe_top1_gap_nextlat_minus_ntp_by_seed": [
+      -0.0048828125,
+      0.015625,
+      -0.005859375
+    ]
+  },
+  "results": [
+    {
+      "seed": 1234,
+      "arm": "gpt",
+      "step": 5645,
+      "device": "cuda:0",
+      "continuations_by_shared_turns": {
+        "1": {
+          "pairs": 384,
+          "final_turn_accuracy": 0.9127604166666666,
+          "joint_accuracy": 0.90234375
+        },
+        "2": {
+          "pairs": 384,
+          "final_turn_accuracy": 0.9036458333333334,
+          "joint_accuracy": 0.890625
+        },
+        "3": {
+          "pairs": 384,
+          "final_turn_accuracy": 0.86328125,
+          "joint_accuracy": 0.8177083333333334
+        }
+      },
+      "probe": {
+        "top1": 0.8935546875,
+        "top5": 0.9951171875
+      }
+    },
+    {
+      "seed": 1234,
+      "arm": "nextlat",
+      "step": 5645,
+      "device": "cuda:0",
+      "continuations_by_shared_turns": {
+        "1": {
+          "pairs": 384,
+          "final_turn_accuracy": 0.9140625,
+          "joint_accuracy": 0.90625
+        },
+        "2": {
+          "pairs": 384,
+          "final_turn_accuracy": 0.88671875,
+          "joint_accuracy": 0.8528645833333334
+        },
+        "3": {
+          "pairs": 384,
+          "final_turn_accuracy": 0.8515625,
+          "joint_accuracy": 0.8059895833333334
+        }
+      },
+      "probe": {
+        "top1": 0.888671875,
+        "top5": 0.9951171875
+      }
+    },
+    {
+      "seed": 1235,
+      "arm": "gpt",
+      "step": 5645,
+      "device": "cuda:0",
+      "continuations_by_shared_turns": {
+        "1": {
+          "pairs": 384,
+          "final_turn_accuracy": 0.90625,
+          "joint_accuracy": 0.9049479166666666
+        },
+        "2": {
+          "pairs": 384,
+          "final_turn_accuracy": 0.90234375,
+          "joint_accuracy": 0.8776041666666666
+        },
+        "3": {
+          "pairs": 384,
+          "final_turn_accuracy": 0.8684895833333334,
+          "joint_accuracy": 0.8255208333333334
+        }
+      },
+      "probe": {
+        "top1": 0.890625,
+        "top5": 0.9951171875
+      }
+    },
+    {
+      "seed": 1235,
+      "arm": "nextlat",
+      "step": 5645,
+      "device": "cuda:0",
+      "continuations_by_shared_turns": {
+        "1": {
+          "pairs": 384,
+          "final_turn_accuracy": 0.9036458333333334,
+          "joint_accuracy": 0.8971354166666666
+        },
+        "2": {
+          "pairs": 384,
+          "final_turn_accuracy": 0.8958333333333334,
+          "joint_accuracy": 0.86328125
+        },
+        "3": {
+          "pairs": 384,
+          "final_turn_accuracy": 0.8489583333333334,
+          "joint_accuracy": 0.7981770833333334
+        }
+      },
+      "probe": {
+        "top1": 0.90625,
+        "top5": 0.99609375
+      }
+    },
+    {
+      "seed": 1236,
+      "arm": "gpt",
+      "step": 5645,
+      "device": "cuda:0",
+      "continuations_by_shared_turns": {
+        "1": {
+          "pairs": 384,
+          "final_turn_accuracy": 0.91015625,
+          "joint_accuracy": 0.90625
+        },
+        "2": {
+          "pairs": 384,
+          "final_turn_accuracy": 0.8841145833333334,
+          "joint_accuracy": 0.8528645833333334
+        },
+        "3": {
+          "pairs": 384,
+          "final_turn_accuracy": 0.8723958333333334,
+          "joint_accuracy": 0.8151041666666666
+        }
+      },
+      "probe": {
+        "top1": 0.900390625,
+        "top5": 0.9951171875
+      }
+    },
+    {
+      "seed": 1236,
+      "arm": "nextlat",
+      "step": 5645,
+      "device": "cuda:0",
+      "continuations_by_shared_turns": {
+        "1": {
+          "pairs": 384,
+          "final_turn_accuracy": 0.9127604166666666,
+          "joint_accuracy": 0.8919270833333334
+        },
+        "2": {
+          "pairs": 384,
+          "final_turn_accuracy": 0.8880208333333334,
+          "joint_accuracy": 0.8489583333333334
+        },
+        "3": {
+          "pairs": 384,
+          "final_turn_accuracy": 0.8450520833333334,
+          "joint_accuracy": 0.7955729166666666
+        }
+      },
+      "probe": {
+        "top1": 0.89453125,
+        "top5": 0.9951171875
+      }
+    }
+  ]
+}

@@ -1,0 +1,730 @@
+{
+  "seeds": [
+    1234,
+    1235,
+    1236
+  ],
+  "config": {
+    "layers": 2,
+    "heads": 4,
+    "width": 128,
+    "train_delays": [
+      4,
+      8,
+      16
+    ],
+    "eval_delays": [
+      4,
+      8,
+      12,
+      16,
+      32,
+      64
+    ],
+    "batch_size": 32,
+    "steps": 400,
+    "eval_every": 100,
+    "eval_examples": 256,
+    "probe_examples_per_delay": 256,
+    "learning_rate": 0.0005,
+    "weight_decay": 0.1,
+    "grad_clip": 1.0,
+    "horizon": 3,
+    "lambda_aux": 1.0,
+    "proj_factor": 0.5,
+    "threads": 2,
+    "precision": "32-true"
+  },
+  "aggregate": {
+    "gpt": {
+      "4": {
+        "answer_accuracy": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "constrained_answer_accuracy": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "before_query/cue": {
+          "mean": 0.9908854166666666,
+          "sample_sd": 0.01578692142315383,
+          "values": [
+            1.0,
+            0.97265625,
+            1.0
+          ]
+        },
+        "at_query/cue": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "8": {
+        "answer_accuracy": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "constrained_answer_accuracy": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "before_query/cue": {
+          "mean": 0.9973958333333334,
+          "sample_sd": 0.004510548978043951,
+          "values": [
+            1.0,
+            1.0,
+            0.9921875
+          ]
+        },
+        "at_query/cue": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "12": {
+        "answer_accuracy": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "constrained_answer_accuracy": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "before_query/cue": {
+          "mean": 0.5,
+          "sample_sd": 0.0,
+          "values": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "at_query/cue": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "16": {
+        "answer_accuracy": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "constrained_answer_accuracy": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "before_query/cue": {
+          "mean": 0.9921875,
+          "sample_sd": 0.013531646934131853,
+          "values": [
+            1.0,
+            0.9765625,
+            1.0
+          ]
+        },
+        "at_query/cue": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "32": {
+        "answer_accuracy": {
+          "mean": 0.328125,
+          "sample_sd": 0.5683291712335379,
+          "values": [
+            0.984375,
+            0.0,
+            0.0
+          ]
+        },
+        "constrained_answer_accuracy": {
+          "mean": 0.8333333333333334,
+          "sample_sd": 0.28867513459481287,
+          "values": [
+            1.0,
+            1.0,
+            0.5
+          ]
+        },
+        "before_query/cue": {
+          "mean": 0.5625,
+          "sample_sd": 0.10825317547305482,
+          "values": [
+            0.5,
+            0.5,
+            0.6875
+          ]
+        },
+        "at_query/cue": {
+          "mean": 0.8333333333333334,
+          "sample_sd": 0.28867513459481287,
+          "values": [
+            1.0,
+            1.0,
+            0.5
+          ]
+        }
+      },
+      "64": {
+        "answer_accuracy": {
+          "mean": 0.07942708333333333,
+          "sample_sd": 0.13757174383034051,
+          "values": [
+            0.23828125,
+            0.0,
+            0.0
+          ]
+        },
+        "constrained_answer_accuracy": {
+          "mean": 0.65625,
+          "sample_sd": 0.2706329386826371,
+          "values": [
+            0.5,
+            0.96875,
+            0.5
+          ]
+        },
+        "before_query/cue": {
+          "mean": 0.7408854166666666,
+          "sample_sd": 0.23464611055911588,
+          "values": [
+            0.75390625,
+            0.96875,
+            0.5
+          ]
+        },
+        "at_query/cue": {
+          "mean": 0.50390625,
+          "sample_sd": 0.0067658234670659265,
+          "values": [
+            0.51171875,
+            0.5,
+            0.5
+          ]
+        }
+      }
+    },
+    "nextlat": {
+      "4": {
+        "answer_accuracy": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "constrained_answer_accuracy": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "before_query/cue": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "at_query/cue": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "8": {
+        "answer_accuracy": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "constrained_answer_accuracy": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "before_query/cue": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "at_query/cue": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "12": {
+        "answer_accuracy": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "constrained_answer_accuracy": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "before_query/cue": {
+          "mean": 0.8333333333333334,
+          "sample_sd": 0.28867513459481287,
+          "values": [
+            1.0,
+            1.0,
+            0.5
+          ]
+        },
+        "at_query/cue": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "16": {
+        "answer_accuracy": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "constrained_answer_accuracy": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "before_query/cue": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "at_query/cue": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "32": {
+        "answer_accuracy": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "constrained_answer_accuracy": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "before_query/cue": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "at_query/cue": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "64": {
+        "answer_accuracy": {
+          "mean": 0.6666666666666666,
+          "sample_sd": 0.5773502691896258,
+          "values": [
+            0.0,
+            1.0,
+            1.0
+          ]
+        },
+        "constrained_answer_accuracy": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "before_query/cue": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "at_query/cue": {
+          "mean": 1.0,
+          "sample_sd": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    }
+  },
+  "paired_differences": {
+    "4": {
+      "answer_accuracy": {
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "constrained_answer_accuracy": {
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "before_query/cue": {
+        "mean": 0.009114583333333334,
+        "sample_sd": 0.01578692142315383,
+        "values": [
+          0.0,
+          0.02734375,
+          0.0
+        ]
+      },
+      "at_query/cue": {
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "8": {
+      "answer_accuracy": {
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "constrained_answer_accuracy": {
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "before_query/cue": {
+        "mean": 0.0026041666666666665,
+        "sample_sd": 0.004510548978043952,
+        "values": [
+          0.0,
+          0.0,
+          0.0078125
+        ]
+      },
+      "at_query/cue": {
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "12": {
+      "answer_accuracy": {
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "constrained_answer_accuracy": {
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "before_query/cue": {
+        "mean": 0.3333333333333333,
+        "sample_sd": 0.2886751345948129,
+        "values": [
+          0.5,
+          0.5,
+          0.0
+        ]
+      },
+      "at_query/cue": {
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "16": {
+      "answer_accuracy": {
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "constrained_answer_accuracy": {
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "before_query/cue": {
+        "mean": 0.0078125,
+        "sample_sd": 0.013531646934131853,
+        "values": [
+          0.0,
+          0.0234375,
+          0.0
+        ]
+      },
+      "at_query/cue": {
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "32": {
+      "answer_accuracy": {
+        "mean": 0.671875,
+        "sample_sd": 0.5683291712335379,
+        "values": [
+          0.015625,
+          1.0,
+          1.0
+        ]
+      },
+      "constrained_answer_accuracy": {
+        "mean": 0.16666666666666666,
+        "sample_sd": 0.2886751345948129,
+        "values": [
+          0.0,
+          0.0,
+          0.5
+        ]
+      },
+      "before_query/cue": {
+        "mean": 0.4375,
+        "sample_sd": 0.10825317547305482,
+        "values": [
+          0.5,
+          0.5,
+          0.3125
+        ]
+      },
+      "at_query/cue": {
+        "mean": 0.16666666666666666,
+        "sample_sd": 0.2886751345948129,
+        "values": [
+          0.0,
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "64": {
+      "answer_accuracy": {
+        "mean": 0.5872395833333334,
+        "sample_sd": 0.7149220130199663,
+        "values": [
+          -0.23828125,
+          1.0,
+          1.0
+        ]
+      },
+      "constrained_answer_accuracy": {
+        "mean": 0.34375,
+        "sample_sd": 0.2706329386826371,
+        "values": [
+          0.5,
+          0.03125,
+          0.5
+        ]
+      },
+      "before_query/cue": {
+        "mean": 0.2591145833333333,
+        "sample_sd": 0.23464611055911588,
+        "values": [
+          0.24609375,
+          0.03125,
+          0.5
+        ]
+      },
+      "at_query/cue": {
+        "mean": 0.49609375,
+        "sample_sd": 0.0067658234670659265,
+        "values": [
+          0.48828125,
+          0.5,
+          0.5
+        ]
+      }
+    }
+  }
+}

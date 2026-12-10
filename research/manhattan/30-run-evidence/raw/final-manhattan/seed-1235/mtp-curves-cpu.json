@@ -1,0 +1,125 @@
+{
+  "seed": 1235,
+  "condition": "mtp",
+  "phase": "curves-cpu",
+  "settings": {
+    "algorithm": "mtp",
+    "seed": 1235,
+    "device": "cuda",
+    "layers": 8,
+    "width": 384,
+    "heads": 8,
+    "horizon": 8,
+    "batch": 32,
+    "microbatch": 4,
+    "max_steps": 5645,
+    "suffix_samples": 0,
+    "steps": 5645,
+    "evaluation_sha256": "91467e6527092af4345b1351d47ef8f7c12a39dff7bb8dd36e66c8b78ed9317f",
+    "data": {
+      "revision": "0de5c8e097ad84d25b181ed6465d007a3583d78c",
+      "train_routes": 1000000,
+      "pairs_per_type": 100,
+      "eval_shard": 362,
+      "block_size": 256,
+      "train_shards": [
+        180,
+        37,
+        74,
+        111,
+        148,
+        222,
+        259,
+        296
+      ],
+      "blocks": 180669,
+      "vocab_size": 4587,
+      "eos": 1
+    },
+    "upstream_commit": "3770be6009cea2b3c455a9ce7f2ca88b504bb955"
+  },
+  "evaluation_sha256": "91467e6527092af4345b1351d47ef8f7c12a39dff7bb8dd36e66c8b78ed9317f",
+  "config": {
+    "seeds": [
+      1234,
+      1235,
+      1236
+    ],
+    "conditions": [
+      "gpt",
+      "full",
+      "weight-005",
+      "weight-010",
+      "weight-025",
+      "half-weight",
+      "double-weight",
+      "smooth-l1",
+      "kl",
+      "mtp"
+    ],
+    "route_inputs_sha256": "d105fe7de4876dd8400058927ad5de084043c6eec9dbaecee12ce8b481d004c5",
+    "training_steps": 5645,
+    "calibration_examples": 1000,
+    "calibration_candidate_limit": 100000,
+    "temperature_bounds": [
+      0.05,
+      20.0
+    ],
+    "ece_bins": 15,
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 721,
+    "trajectory_rank_blocks": 256,
+    "trajectory_loss_blocks": 32
+  },
+  "inference": {
+    "device": "cpu",
+    "gpu": null,
+    "torch": "2.6.0+cu124"
+  },
+  "available_steps": [
+    564,
+    2822,
+    5645
+  ],
+  "recorded_steps": [
+    564,
+    2822,
+    5645
+  ],
+  "rank_blocks_sha256": "d0d933b0e9a9de9b70700c5eadd8e169592de4d45489e16b0b2e4c0135b90452",
+  "milestones": [
+    {
+      "step": 564,
+      "effective_rank": 157.49260825331183,
+      "illegal_pct": 34.61444022861542,
+      "three_turn_accuracy": 0.62109375,
+      "heldout_losses": {
+        "loss": 3.3650529384613037,
+        "next_token_loss": 1.6928084641695023,
+        "mtp_loss": 1.6722444742918015
+      }
+    },
+    {
+      "step": 2822,
+      "effective_rank": 190.93930578221074,
+      "illegal_pct": 18.187471308730892,
+      "three_turn_accuracy": 0.7643229166666666,
+      "heldout_losses": {
+        "loss": 2.9401313066482544,
+        "next_token_loss": 1.355929359793663,
+        "mtp_loss": 1.5842019468545914
+      }
+    },
+    {
+      "step": 5645,
+      "effective_rank": 196.7678691929389,
+      "illegal_pct": 10.340497817051073,
+      "three_turn_accuracy": 0.8580729166666666,
+      "heldout_losses": {
+        "loss": 2.764935404062271,
+        "next_token_loss": 1.2249339818954468,
+        "mtp_loss": 1.5400014221668243
+      }
+    }
+  ]
+}

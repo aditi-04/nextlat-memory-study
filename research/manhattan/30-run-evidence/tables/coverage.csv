@@ -1,0 +1,31 @@
+seed,condition,objective,route_summary,route_case_records,cpu_native_rollout,cpu_oracle_rollout,cpu_screen,calibration_oracle_geometry,checkpoint_stages_cuda,checkpoint_stages_cpu
+1234,gpt,True,True,True,True,True,True,True,564 2822 5645,564 2822 5645
+1235,gpt,True,True,True,True,True,True,True,564 2822 5645,564 2822 5645
+1236,gpt,True,True,True,True,True,True,True,564 2822 5645,564 2822 5645
+1234,weight-005,True,True,True,True,False,True,True,564 2822 5645,564 2822 5645
+1235,weight-005,True,True,True,True,False,True,True,,564 2822 5645
+1236,weight-005,True,True,True,True,False,True,True,,564 2822 5645
+1234,weight-010,True,True,True,True,False,True,True,564 2822 5645,564 2822 5645
+1235,weight-010,True,True,True,True,False,True,True,564 2822 5645,564 2822 5645
+1236,weight-010,True,True,True,True,False,True,False,564 2822 5645,564 2822 5645
+1234,weight-025,True,True,True,True,False,True,True,564 2822 5645,564 2822 5645
+1235,weight-025,True,True,True,True,False,True,True,564 2822 5645,564 2822 5645
+1236,weight-025,True,True,True,True,False,True,True,564 2822 5645,564 2822 5645
+1234,half-weight,True,True,True,True,False,True,True,564 2822 5645,564 2822 5645
+1235,half-weight,True,True,True,True,False,True,True,564 2822 5645,564 2822 5645
+1236,half-weight,True,True,True,True,False,True,True,,564 2822 5645
+1234,full,True,True,True,True,True,True,True,564 2822 5645,564 2822 5645
+1235,full,True,True,True,True,True,True,True,564 2822 5645,564 2822 5645
+1236,full,True,True,True,True,True,True,True,564 2822 5645,564 2822 5645
+1234,double-weight,True,True,True,True,False,True,True,564 2822 5645,564 2822 5645
+1235,double-weight,True,True,True,True,False,True,True,,564 2822 5645
+1236,double-weight,True,True,True,True,False,True,True,564 2822 5645,564 2822 5645
+1234,smooth-l1,True,True,True,True,False,True,True,,564 2822 5645
+1235,smooth-l1,True,True,True,True,False,True,True,564 2822 5645,564 2822 5645
+1236,smooth-l1,True,False,False,True,False,True,True,564 2822 5645,564 2822 5645
+1234,kl,True,True,True,True,False,True,True,,564 2822 5645
+1235,kl,True,True,True,True,False,True,True,,564 2822 5645
+1236,kl,True,True,True,True,False,True,True,564 2822 5645,564 2822 5645
+1234,mtp,True,True,True,True,False,True,True,,564 2822 5645
+1235,mtp,True,True,True,True,False,True,True,564 2822 5645,564 2822 5645
+1236,mtp,True,True,True,True,False,True,True,564 2822 5645,564 2822 5645

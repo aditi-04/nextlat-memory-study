@@ -1,0 +1,19 @@
+{
+  "observed_at_utc": "2026-11-16T02:36:44.325789+00:00",
+  "source": "User-pasted terminal log plus native Safari screenshot of remote status.json; not a downloaded result archive",
+  "branch": "codex/gpu-supervision-controls",
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "smoke_check_complete": true,
+  "unit_checks_passed": 3,
+  "planned_models": 40,
+  "completed_at_500_updates": 40,
+  "saved_status": {
+    "completed": 0,
+    "planned": 40,
+    "current_budget": 2000,
+    "completed_at_current_budget": 27,
+    "status": "running",
+    "runs": []
+  },
+  "interpretation": "completed counts models at the final 6000-update budget; no final models yet. Printed validation recall does not establish delay-64 performance. Saved metrics still require retrieval and aggregation."
+}
